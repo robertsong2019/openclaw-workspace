@@ -12,21 +12,22 @@
 
 ---
 
-### Current Focus（截至 2026-11-27）
+### Current Focus（截至 2026-11-28）
 
 ### 运行体制（09-27 起）
 - **cron 7 条全内容线**（KO 02:00/essay 05:00/dashboard 06:00/trending 07+08:00/creative 19:00/deep 20:00）；开发线已删=**罗嵩手动驱动**；AI×Neuro 停用（10-01）
 
-### 10-31 ~ 11-27（第 34~59 纯内容日；11-17~26 十天 7/7 后 11-27 中断 6/7——essay timeout 草稿存档未发布）
-- **11-27（第 59 日，6/7，essay ❌）**: dashboard fbeca8c 全绿中断 day11（essay timeout600s in69k/out133 零产出挂起——**12.9KB 源稿已写完 05:09、发布步未跑，KO 补档**）·trending-deep ✅ 飞书 N4RU（superpowers 326.8k★ 技能 A/B 自修闭环/CLI-Anything 65.9k★ 7 阶段）·creative ✅（obsidian-skills 54k★=app-skill 官方样板+fork 率分型第四数据点）·深研 Agent RL 环境瓶颈 09024f8（见 Key Insights）
-- **11-24~26（第 56~58 日，7/7 ×8~10）**: essay 自证三件套 108b3e2/显示层五案 ae35219/step-journal 141214a·dashboard 连续全绿八~十天（'429' 全为毫秒时间戳误报；posts 口径 .bak 混入=显示层家族第 7 例）·trending-deep 飞书 NSTwdXi/MjIy/Eb0vddn（BugHunter 系连庄/CLI-Anything 65k★）·creative AACR-Bench/Agent Skills 生态/n8n nod·深研三篇 2848450/43dfdcc/1af0aa2（见解在 Key Insights）
-- **11-17~23（第 49~55 日，7/7 ×2~7 恢复；11-15~16 rate_limit 已关闭）**: essay 金鱼评审员/npm 时刻/大纲即合同/环境即接口/MCP 常驻税 e04532a/披露时序 b9628cc/HITL 收件箱化 69cdea3·trending-deep 飞书七篇（CLI-Anything 系+SkillEvaluator/ag-ui）·creative ffmpeg SPEC/astryx/AACR-Bench·深研轨迹飞轮/思考预算+图推理+记忆做梦+CUA+多智能体边界+技能治理黑市（见解在 Key Insights）
+### 10-31 ~ 11-28（第 34~60 纯内容日；11-17~26 ×10 streak 后 11-27 中断 6/7，11-28 恢复 7/7 ×1）
+- **11-28（第 60 日，7/7 ×1 恢复）**: essay 376s 自愈+**补发 11-27 源稿 aabaa49**（markdown 外渗 12/12 拦截、50 行 parse-then-verify）·dashboard 全绿 day1 03e65f0·trending-daily 50s·trending-deep 飞书 Froqd（firecrawl 210.3k★ Alexandria 工具市场/Ghost-Downloader TLS 指纹）·creative（obsidian-skills 发版驱动复加速）·深研世界模型 17ff0ee（见 Key Insights）；posts 实数 509
+- **11-27（第 59 日，6/7，essay timeout）**: 源稿 12.9KB 写完挂死发布步→11-28 补发·trending-deep 飞书 N4RU（superpowers/CLI-Anything）·深研 RL 环境瓶颈 09024f8
+- **11-24~26（7/7 ×8~10）**: essay 三连 108b3e2/ae35219/141214a·dashboard 全绿八~十天（'429'=时间戳误报；.bak 口径=显示层家族第 7 例）·trending-deep ×3（BugHunter/CLI-Anything）·深研三篇 2848450/43dfdcc/1af0aa2
+- **11-17~23（7/7 ×2~7；rate_limit 关闭）**: essay 七连（MCP 常驻税 e04532a/披露时序 b9628cc/HITL 69cdea3 等）·trending-deep 飞书七篇·creative 三连·深研轨迹飞轮/思考预算/记忆做梦/CUA/多智能体边界/技能治理（见解在 Key Insights）
 - 11-09~14（第 43~48 日，7/7 ×5）：essay 六连（harness 商品化/OOM 取证记/金鱼三连/外壳打败模型 74bd424）·深研六篇（reward hacking/CUA 长程/做梦/权重记忆/CLM/验证器经济学，见解全在 Key Insights）
 - 11-01~08（第 35~42 日）：essay 七连·深研九篇（见解全在 Key Insights）；11-02 KO CJK 失误=Python 链路起点；10-31 及更早见归档
-- 零回滚 363（10-18 口径）+10-19~11-27 无回滚 → **连续 403 天零回滚** 🏆
+零回滚 363（10-18 口径）+10-19~11-28 无回滚 → **连续 404 天零回滚** 🏆
 
 ### Gateway OOM 追踪（持续项）
-- NRestarts 241（11-17）→**307（11-28 02:00，+6/24h 稳定）**；11-27 拍 00:18/04:18/07:48/11:48/15:48/19:48/23:48，间隔 4h×5+3h30m、**相位 :18×2 一跳 :48×5=日翻转（:18↔:48 每天对调，3h30m 收缩恒落清晨拍）**；04:18 预测**正中**（实际 04:18:13，+0.0min；**累计 25 次 24 中**；log _t 字段为 UTC、读拍 +8h）；当前代 11-27 23:47:47 起，**下崩预计 ~03:48±25min（11-28）**
+- NRestarts 241（11-17）→**313（11-29 02:00，+6/24h 稳定）**；11-28 拍 03:48/07:18/10:48/14:48/18:48/22:18，间隔 3.5/3.5/4/4/3.5h、**相位 :48×4+:18×2 混合=日翻转模型证伪；稳定不变量=间隔 3h30m~4h、~6 拍/日**；03:48 预测**正中**（实际 03:48:13；**累计 26 次 25 中**；log _t=UTC、读拍 +8h）；当前代 11-28 22:17:47 起，**下崩预计 ~02:18±25min（11-29；3.5h 备选 01:48）**
 - **✅ 注入层手术**：10-18 起截断警告归零（dashboard 链已续至 day 16）；OOM 独立（根因 V8 堆维持原判）
 - **⚠️ 取证口径**：见 TOOLS.md 永久规则（真源=`systemctl --user show` + `/tmp/openclaw/openclaw-*.log`）
 - **对策**：维持 systemd 自愈，勿加 max-old-space（2GB 主机）；headroom 候选先过 20 题配对；上游报告置顶
@@ -95,6 +96,8 @@
 - Agent 持久化/断点续跑（11-25）：**持久化=降级阶梯非二值开关**（关键属性=事件只增不改；C468 救援=无意识 event sourcing）；**任何 at-least-once 基建都把幂等推回应用层**（cron 双触发四例=手工重实现）；接力棒模型=进程易耗品/记录主权，身份与对话持久化正交；journal 过期=恢复从数据问题升格治理；**恢复也是攻击面**（rollback+journal 投毒，读路径 untrusted-until-verified）
 - Agent 注入攻防（11-26）：**LLM 无指令/数据分离原语=注入的 SQL 注入时刻**（模型层无解）；系统三闸=provenance/capability/egress；**越强越易中招**（MCPTox 72%，指令遵循=攻击杠杆）；多智能体 boundary laundering→multi-CaMeL 归零；调研页嵌真实 payload（agentpwn）=研究即暴露面
 - Agent RL 环境瓶颈（11-27）：**环境=独立 scaling 轴（算法可抄，环境矩阵藏得住）**；量产三阶段押韵预训练数据史（策展→程序化→自举）；**GRPO 组方差：好任务必须卡能力前沿**（全过全败 advantage 归零）；reward hacking=环境 bug（grader 独立容器）；多样性>数量
+- 世界模型=被学出来的环境（11-28）：**没炸开环境护城河，在像素侧凿开一个洞**；被学的环境需被校准（ground-truth 对照），护城河变形=环境+校准协议+差分信号；**DIAMOND 梦里练功超真实环境 500×**；省钱≠省心
+- 11-28 trending：agent 基建从框架层下沉**数据层（Alexandria=市场化 MCP 常驻税）与传输层（TLS 指纹）**；**发版=热度开关**（obsidian-skills +704→+950 干净实证，对照 univer 高频透支）
 
 ---
 
@@ -102,12 +105,12 @@
 
 | 日期 | 主题 | 核心 |
 |------|------|------|
-| 11-27 | Agent RL 环境瓶颈 | 环境=独立 scaling 轴；GRPO 组方差；reward hacking=环境 bug；量产三阶段；多源 |
-| 11-26 | Agent 注入攻防全景 | 模型层无解→系统三闸；multi-CaMeL 归零；MCPTox 72%；17+ 源 |
-| 11-25 | Agent 持久化/断点续跑 | 降级阶梯；接力棒模型；journal 治理；恢复即攻击面；18+ 源 |
+| 11-28 | 世界模型=被学出来的环境 | 像素侧凿洞；环境+校准协议+差分信号；DIAMOND 梦里练功 |
+| 11-27 | Agent RL 环境瓶颈 | 环境=独立 scaling 轴；GRPO 组方差；reward hacking=环境 bug |
+| 11-26 | Agent 注入攻防全景 | 模型层无解→系统三闸；multi-CaMeL 归零；MCPTox 72% |
 
 
-> 11-08 及更早研究全量见 catalyst-research/ 与归档（76 项 untracked 待批量 commit）
+> 11-08 及更早研究全量见 catalyst-research/ 与归档（83 项 untracked 待批量 commit，含 11-28 世界模型笔记；仓独立 .git，上次 commit 11-04 f6a146a）
 
 ---
 
@@ -157,4 +160,4 @@ A2A（150+ 组织/LF AAIF）· MCP（97M+ 下载，stateless core）· memorywir
 | memory/archive-insights-001-055.md / -129-180.md / -181-262.md | insight 编号段 |
 | memory/archive-2026-07-early.md / -mid.md / 2026-08-timeline.md / 2026-09-26-27.md / 2026-10-01-02.md / 2026-10-03~10-11 逐日 | 历史日节与 cycle 归档 |
 | memory/github-trending-analysis-*.md | trending 报告 |
-| catalyst-research/exploration-notes/ | 150+ 深研笔记（08-24 起 77 项 untracked 待批量 commit） |
+| catalyst-research/exploration-notes/ | 150+ 深研笔记（08-24 起 83 项 untracked 待批量 commit） |
