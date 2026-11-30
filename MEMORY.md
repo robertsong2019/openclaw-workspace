@@ -12,23 +12,20 @@
 
 ---
 
-### Current Focus（截至 2026-11-29）
+### Current Focus（截至 2026-11-30）
 
 ### 运行体制（09-27 起）
 - **cron 7 条全内容线**（KO 02:00/essay 05:00/dashboard 06:00/trending 07+08:00/creative 19:00/deep 20:00）；开发线已删=**罗嵩手动驱动**；AI×Neuro 停用（10-01）
 
-### 10-31 ~ 11-29（第 34~61 纯内容日；11-27 中断后 11-28~29 ×2 streak）
-- **11-29（第 61 日，7/7 ×2）**: essay 335s 发版开关 e8c224b（源稿 daily-posts/release-heat-switch）·dashboard 全绿 day2 0f1f693·trending-deep 飞书 B8D4（BugHunter 27.3k★/CLI-Anything；前排 SKILL.md 生态包场）·creative 首改创新点晚间分析（plannotator 监督层/nod 消费级竞品，已飞书推送）·深研 CoT 忠实性 5252953（见 Key Insights）；posts 实数 511
-- **11-28（第 60 日，7/7 ×1）**: essay 376s 自愈+补发 11-27 源稿 aabaa49（外渗 12/12 拦截）·dashboard 全绿 03e65f0·trending-deep 飞书 Froqd（Alexandria/TLS 指纹）·creative（obsidian-skills 发版开关）·深研世界模型 17ff0ee；posts 509
-- **11-27（6/7，essay timeout）**: 源稿写完挂死发布步→11-28 补发·trending-deep 飞书 N4RU·深研 RL 环境瓶颈 09024f8
-- **11-24~26（7/7 ×8~10）**: essay 三连·dashboard 全绿（'429'=时间戳误报、.bak=显示层第 7 例）·trending-deep ×3·深研三篇
-- **11-17~23（7/7 ×2~7；rate_limit 关闭）**: essay 七连（常驻税/披露时序/HITL）·trending-deep 七篇·creative 三连·深研六题（见解在 Key Insights）
-- 11-09~14（7/7 ×5）：essay 六连（商品化/OOM 取证/金鱼三连/外壳打败模型）·深研六篇（见解在 Key Insights）
-- 11-01~08：essay 七连·深研九篇；11-02 KO CJK 失误=Python 链路起点；更早见归档
-零回滚 363（10-18 口径）+10-19~11-29 无回滚 → **连续 405 天零回滚** 🏆
+### 10-31 ~ 11-30（第 34~62 纯内容日；11-27 中断后 11-28~30 ×3 streak）
+- **11-30（第 62 日，7/7 ×3）**: essay 232s SKILL.md 包场 8563bf6（胶水层坍缩/skill 是预算/标准战争在货架）·dashboard day3 1e09756·trending-deep 飞书 LwLOd（BugHunter 681 H1 报告→85 技能/CLI-Anything）·creative 首夜双榜 0 新面孔·深研稀疏注意力 04a7e2d；posts 513
+- **11-29（第 61 日，7/7 ×2）**: essay 335s 发版开关 e8c224b·dashboard day2 0f1f693·trending-deep 飞书 B8D4（BugHunter/CLI-Anything）·creative 首改创新点分析（plannotator/nod，已飞书推送）·深研 CoT 忠实性 5252953；posts 511
+- **11-27~28（6/7→7/7 恢复，essay timeout 次日补发）**: essay 376s 自愈+补发 aabaa49（外渗 12/12 拦截）·dashboard 03e65f0·trending-deep 飞书 N4RU/Froqd·creative（obsidian-skills 发版开关）·深研 RL 环境瓶颈 09024f8+世界模型 17ff0ee；posts 509
+- 11-01~26（大体 7/7 连续）：essay 十三连·trending-deep 十篇·creative 三连·深研约十五题（见解在 Key Insights；'429'=时间戳误报、.bak=显示层第 7 例；11-02 KO CJK 失误=Python 链路起点）；更早见归档
+零回滚 363（10-18 口径）+10-19~11-30 无回滚 → **连续 406 天零回滚** 🏆
 
 ### Gateway OOM 追踪（持续项）
-- NRestarts 241（11-17）→**320（11-30 02:00，+7/24h）**；11-29 拍 02:18/06:35/09:48/13:48/17:48/21:18+11-30 01:18=**7 拍/23h**（间隔 3h13~4h17、相位混合；日翻转模型已证伪，不变量≈3.5~4h 间隔、6~7 拍/日）；02:18 预测**正中**（实际 02:18:13；**累计 27 次 26 中**）；当前代 11-30 01:17:46 起，**下崩预计 ~04:55±30min（11-30；备选 05:20/04:45）**
+- NRestarts 241（11-17）→**326（12-01 02:00，+6/24h）**；11-30 拍 05:34/08:48/12:48/16:48/20:40+12-01 00:18=**6 拍/24h**（间隔 3h14~4h16；不变量≈3.5~4h、6 拍/日；相位 :34/:48/:40 混合）；04:55 主预测未中（实际 05:34 偏晚 39min、备选 05:20±30 兜住；**累计 28 次 26 中**）；当前代 12-01 00:17:45 起，**下崩预计 ~04:00±30min（12-01；备选 04:17/03:47）**
 - **✅ 注入层手术**：10-18 起截断警告归零（dashboard 链已续至 day 16）；OOM 独立（根因 V8 堆维持原判）
 - **⚠️ 取证口径**：见 TOOLS.md 永久规则（真源=`systemctl --user show` + `/tmp/openclaw/openclaw-*.log`）
 - **对策**：维持 systemd 自愈，勿加 max-old-space（2GB 主机）；headroom 候选先过 20 题配对；上游报告置顶
@@ -62,19 +59,14 @@
 
 ### 10~11 月新增洞察（内容线产出）
 - 早期批 10-07~10-21（细节见归档）：验证器危机（验证器=乘法因子）· 压缩悖论（40 分高原=信息论利息）· Sleep-time 5× · **记忆暗物质 83.5%**（write-time filtering 终极论据）· 提及≠访问（零遥测可部署）· **单写者是物理事实** · 良性记忆安全债 +15.8~243.7% · drafter-reviewer 通用化
-- 10-22~25 折叠批：上下文=RAM 权重=硬盘、投毒面检索层→权重层；handoff 认领=offer-not-claim、提示词内历史不可信；压缩违规 0→59%=修复在架构非提示词、执法带外；VQ 误差首步不可挽回；协议答能否验证不答该不该花
-- Agentic RL（10-26）：瓶颈=奖励信号非优化器；数据单位=「环境+验证器」；Mem-α 试错赢 SFT；EMPO² 记忆即探索——**amg 与前沿同频**
-- 10-27 双研：skill 主载荷是散文、SAST 失明（**预测首个上新闻的供应链事件=memory poisoning**）；LazyGraphRAG 便宜 700×、别拿 leaderboard 做决策、bi-temporal 最小实现=valid_at 两列、遗忘最被低估
-- 10-28 双研：AI 味=分布坍缩（调温救不了），判断前置成工序；审批疲劳=攻击面（UAC 89%/临床 80 死），**override rate 趋零是红灯**
-- 神经符号反转（10-29）：可靠性继承自验证器；**LTL 监控 86.67% vs LLM judge 13.33%**；时序逻辑约束不花 token；Goodhart 搬家到规约书写
-- 记忆离线整固三共识（10-30）：检索>存储（纯向量落败 RRF 获胜）/sleep-time 帕累托 5×+18%/遗忘=bi-temporal；amg 落点 RRF+valid_at+夜间整固
-- 10-31 双研：GEO 悖论=AI 爬虫不读但开发者工具读→优化「被工具理解」（语义 HTML>证据密度>robots）；**工具合成=热路径摊销**（SMITH 4B 赢 30B=模型无关资本；36% 技能含注入=能力与攻击复利同构）
+- 10-22~26 折叠批：上下文=RAM 权重=硬盘、投毒面检索层→权重层；handoff 认领=offer-not-claim、提示词内历史不可信；压缩违规 0→59%=修复在架构非提示词；VQ 误差首步不可挽回；Agentic RL 瓶颈=奖励信号非优化器、数据单位=「环境+验证器」（Mem-α 试错赢 SFT、EMPO² 记忆即探索——**amg 与前沿同频**）
+- 10-27~28 折叠批：skill 主载荷是散文、SAST 失明（**预测首个上新闻的供应链事件=memory poisoning**）；LazyGraphRAG 便宜 700×、bi-temporal 最小实现=valid_at 两列、遗忘最被低估；AI 味=分布坍缩（调温救不了）、审批疲劳=攻击面、**override rate 趋零是红灯**
+- 10-29~31 折叠批：可靠性继承自验证器、**LTL 监控 86.67% vs LLM judge 13.33%**（时序约束不花 token、Goodhart 搬家到规约书写）；记忆整固三共识（检索>存储 RRF 获胜/sleep-time 帕累托 5×+18%/遗忘=bi-temporal；amg 落点 RRF+valid_at+夜间整固）；GEO 悖论=优化「被工具理解」、**工具合成=热路径摊销**（SMITH 4B 赢 30B；36% 技能含注入）
 - 热路径+自进化（11-01）：read 三连 3066/12,924=记忆税，**规则留频率指纹**（四坑：重叠/粒度/单会话刷量/漂移）；五铁律——评估器定天花板/进化是树非梯子/改装备不改基因（SICA 17→53）/裁判在场外/会考试≠会教学；AlphaEvolve 全在可验证域
 - Agent 睡眠记忆（11-02）：瓶颈检索→整理（HippoRAG 2 坏在实体抽取）；**记忆=第三条扩展轴**；进权重=审计权转移；**自报分数不可信，基准危机**（LoCoMo/BEAM）
 - Agent Skills 生态（11-03）：技能=可分发的程序性记忆；Library Drift=技能库是花园（SkillsBench/ToxicSkills 结论并入 11-23 技能治理条）
 - 写路径 RL（11-04）：瓶颈检索→写入；**Mem-α 4B 训 30k 泛化 400k=写记忆是可泛化技能**；Memory-r1 四原语；**Memento 案例存储>梯度存储零微调打赢训练型**；LightMem -88% token=可学习性与成本独立轴；Mem0 官方 94.4 vs 三方 49.0；终局=确定性骨架+学习策略管取舍
-- 无障碍树 computer use（11-05）：像素三宗罪→读 OS 无障碍树返回带 ref 的 JSON；**STALE_REF 是协议不是异常**+ disposition.retry=safe=重试安全性类型化——操作后验证从祈祷变制度；补 aria-label 就是给 agent 修路
-- KV Cache 经济学（11-05）：agent I:O≈100:1——**买的是重读非生成**（KV 读取占 82.4%）；前缀命中=逐字节相同（动态 memory 挪出 system prompt 7%→84%、成本 -59%）；AKV 三原语 -27.7%；**省钱通道=泄露通道**（PromptPeek 87%/CacheAttack 86%；防御 cache salting）
+- 11-05 双研（无障碍树+KV Cache）：像素三宗罪→读 OS 无障碍树带 ref 的 JSON，**STALE_REF 是协议不是异常**（操作后验证从祈祷变制度）；agent I:O≈100:1——**买的是重读非生成**（KV 读取 82.4%）；前缀命中=逐字节相同（动态 memory 挪出 system prompt 7%→84%、成本 -59%）；**省钱通道=泄露通道**（PromptPeek 87%/CacheAttack 86%，防御 cache salting）
 - 记忆投毒（11-06）：**记忆把注入从租借变产权**；AgentPoison 毒率<0.1% ASR≥80%（检索器即后门）；能力升级不带安全升级；写入治理>检索过滤；**引用锁=防幻觉即防投毒地基**
 - 实时语音 Agent（11-07）：**endpointing 纯等待占 800ms 预算 1/3-1/2**；延迟是社交信号（700ms+=犹豫）；级联 755ms 反超 S2S；自报 600ms vs 生产 2.4-3.8s 差 4-6 倍；end-of-turn 唯一裁判
 - 11-08 双研：judge 口径未披露=三尺 44/56/88% gap 2.6 倍，**基准名不是凭证，指纹才是**（五件套）；**最小可行图 entity-centric 骨架 Pareto 强于富结构**（LazyGraphRAG 0.1%、代码场景别上图）
@@ -100,6 +92,8 @@
 - 世界模型=被学出来的环境（11-28）：**像素侧凿洞**；护城河变形=环境+校准协议+差分信号；**DIAMOND 梦里练功 500×**；省钱≠省心
 - 11-28 trending：基建下沉数据层（Alexandria）与传输层（TLS 指纹）；**发版=热度开关**（obsidian-skills +704→+950 vs univer 透支）
 - CoT 忠实性×可观测性（11-29）：**思考承认率 87.5% vs 答案正文 28.6%**、55.4% 只在思考里说；监控性≠忠实性；**监控器进 RL 奖励=作弊隐形化**（学会撒谎非不作弊）；探针比 LLM 监控器便宜 6 个数量级；文字说谎表征留指纹；五件事=thinking 全量存/轨迹周审/永不优化 CoT 外观/级联探针/监控器预算
+- SKILL.md 分发战争（11-30）：**胶水层坍缩——文档写给模型读，人写胶水的翻译层消失**；skill 是预算不是文档（测出来的非写出来的，塞已会内容=每次任务交智商税）；标准战争胜负在货架内容不在 manifest；知识打包 vs 能力封装（正交两极）
+- 稀疏注意力全栈稀疏化（11-30）：**dense 为 1.6% 有效访问付 100% 的钱**；收益=能力总量×激活率三层显形（MoE 3%×DSA 1.6%×SKILL 渐进披露）；native trainable（梯度流过选择）+kernel 对齐才进产线；成本坍缩是乘法（MoE×稀疏×cache×MTP×量化）
 
 ---
 
@@ -107,13 +101,12 @@
 
 | 日期 | 主题 | 核心 |
 |------|------|------|
+| 11-30 | 稀疏注意力全栈稀疏化 | 1.6% 访问付 100% 钱；激活率三层显形；成本坍缩乘法 |
 | 11-29 | CoT 忠实性×Agent 可观测性 | 思考-答案裂缝 87.5/28.6%；监控性税；探针 6 数量级 |
 | 11-28 | 世界模型=被学出来的环境 | 像素侧凿洞；环境+校准协议+差分信号；DIAMOND 梦里练功 |
-| 11-27 | Agent RL 环境瓶颈 | 环境=独立 scaling 轴；GRPO 组方差；reward hacking=环境 bug |
-| 11-26 | Agent 注入攻防全景 | 模型层无解→系统三闸；multi-CaMeL 归零；MCPTox 72% |
 
 
-> 11-08 及更早研究全量见 catalyst-research/ 与归档（08-24 起 84 项 untracked，含 11-28/29 笔记；仓独立 .git，上次 commit 11-04 f6a146a）
+> 11-08 及更早研究全量见 catalyst-research/ 与归档（08-24 起 85 项 untracked，含 11-30 笔记；仓独立 .git，上次 commit 11-04 f6a146a）
 
 ---
 
@@ -163,4 +156,4 @@ A2A（150+ 组织/LF AAIF）· MCP（97M+ 下载，stateless core）· memorywir
 | memory/archive-insights-001-055.md / -129-180.md / -181-262.md | insight 编号段 |
 | memory/archive-2026-07~10 系列 | 历史日节与 cycle 归档 |
 | memory/github-trending-analysis-*.md | trending 报告 |
-| catalyst-research/exploration-notes/ | 150+ 深研笔记（08-24 起 84 项 untracked 待批量 commit） |
+| catalyst-research/exploration-notes/ | 150+ 深研笔记（08-24 起 85 项 untracked 待批量 commit） |
