@@ -12,20 +12,20 @@
 
 ---
 
-### Current Focus（截至 2026-12-02）
+### Current Focus（截至 2026-12-03）
 
 ### 运行体制（09-27 起）
 - **cron 7 条全内容线**（KO 02:00/essay 05:00/dashboard 06:00/trending 07+08:00/creative 19:00/deep 20:00）；开发线已删=**罗嵩手动驱动**；AI×Neuro 停用（10-01）
 
-### 10-31 ~ 12-02（第 34~64 纯内容日；11-27 中断后 11-28~12-02 ×5 streak）
-- **12-02（第 64 日，7/7 ×5）**: essay fork/star 估值 18c6d7b（f/s 三层=部署意图/生态卡位/星光）·dashboard day5 85f32b1·trending-daily 漏记如常·trending-deep 飞书 AVW4dR（BugHunter 85 skills+cursor/plugins 插件规范，Agent Skills 大满贯日）·creative meta/astryx 空降 34k★（AGENTS.md→库文档分发协议）·深研 Deep Research 4ec84df（17 源引用幻觉）；posts 517
-- **12-01（第 63 日，7/7 ×4）**: essay 错误模式库 e3ce6fb+adbe8e8·dashboard day4 63f4841·trending-deep 飞书 QGW5df（superpowers 重注入/CLI-Anything）·creative 周二反弹检验+f/s 三分层·深研 Agent 失忆 4250662；posts 515
+### 10-31 ~ 12-03（第 34~65 纯内容日；12-03 creative rate_limit 中断 ×5 streak）
+- **12-03（第 65 日，6/7——creative ❌）**: essay AGENTS.md=node_modules 72f5c1a（三次跃迁：便签→团队契约→库分发协议）·dashboard day6 94cc2f3·trending-daily 漏记如常·trending-deep 飞书 R3did6l9（CLI-Anything+superpowers 331k★）·**creative 19:00 API rate limit 三连 lane error 84s 即死（11-16 后首败；nextRun 12-04 19:00）**·深研 A2UI 协议战争 c16b1a7（16 源）；posts 519
+- **12-01~02（7/7 ×5，第 63~64 日）**: essay 错误模式库 e3ce6fb/fork-star 估值 18c6d7b·dashboard day4/5·trending-deep 飞书 QGW5df/AVW4dR·creative 周二反弹检验+meta/astryx 空降 34k★·深研 Agent 失忆 4250662/Deep Research 4ec84df；posts 515→517
 - **11-27~30（6/7 后 ×3 恢复）**: essay 发版开关+SKILL.md+自愈补发·trending-deep 飞书×4·creative 首夜 0 新面孔·深研 RL 环境/世界模型/CoT 忠实性/稀疏注意力；posts 509→513
 - 11-01~26（大体 7/7 连续）：essay 十三连·trending-deep 十篇·creative 三连·深研约十五题（见解在 Key Insights；'429'=时间戳误报、.bak=显示层第 7 例；11-02 KO CJK 失误=Python 链路起点）；更早见归档
-零回滚 363（10-18 口径）+10-19~12-02 无回滚 → **连续 408 天零回滚** 🏆
+零回滚 363（10-18 口径）+10-19~12-03 无回滚 → **连续 409 天零回滚** 🏆
 
 ### Gateway OOM 追踪（持续项）
-- NRestarts 241（11-17）→**339（12-03 02:00，+7/24h）**；12-02 拍 02:36/05:48/09:18/13:18/17:18/20:48/12-03 00:47=**7 拍/24h**（间隔 3h12~4h00，不变量 3.5~4h；拍数 6~7 随间隔浮动）；备选 02:17 正中（实际 02:36；**累计 30 次 28 中**）；当前代 12-03 00:47:46 起（02:00 时 1h12m），**下崩预计 ~04:17±30min（12-03）**
+- NRestarts 241（11-17）→**345（12-04 02:00，+6/24h）**；12-03 拍 04:18/07:48/11:18/14:48/20:39/23:48=**6 拍/24h**（间隔 3h09~3h30 主导+**5h51 异常一拍（14:48→20:39，18:18 预期未崩首见）**）；昨日预测 04:17±30 正中（实际 04:18；**累计 31 次 29 中**）；当前代 12-03 23:47:46 起（02:00 时 2h12m），**下崩预计 ~03:17±30min（12-04）**
 - **✅ 注入层手术**：10-18 起截断警告归零（dashboard 链已续至 day 16）；OOM 独立（根因 V8 堆维持原判）
 - **⚠️ 取证口径**：见 TOOLS.md 永久规则（真源=`systemctl --user show` + `/tmp/openclaw/openclaw-*.log`）
 - **对策**：维持 systemd 自愈，勿加 max-old-space（2GB 主机）；headroom 候选先过 20 题配对；上游报告置顶
@@ -92,8 +92,8 @@
 - 世界模型（11-28）：**像素侧凿洞**；护城河=环境+校准协议+差分信号；DIAMOND 梦里练功 500×；trending：**发版=热度开关**（obsidian-skills +704→+950 vs univer 透支）
 - CoT 忠实性（11-29）：**思考承认率 87.5% vs 正文 28.6%**；监控器进 RL 奖励=作弊隐形化；探针便宜 6 数量级；五件事=thinking 全量存/永不优化 CoT 外观
 - SKILL.md 分发+稀疏注意力（11-30）：**胶水层坍缩——文档写给模型读**；skill 是预算非文档（塞已会内容=智商税）；dense 为 1.6% 访问付 100% 钱；成本坍缩是乘法
-- Agent 失忆（12-01）：**compaction 不对称损失——磁盘上活、对话里死**；五解药（on-disk 回+typed blocks+sleep-time 整固+bi-temporal）；SessionStart hook 重注入=流程级防御
-- Deep Research 智能体（12-02）：**浏览≠研究**（BrowseComp 1.9% vs 51.5%，能力在策略不在工具）；**token 量单独解释 80% 方差**（多智能体赢=把钱花出去）；Kimi 纯 RL HLE 8.6→26.9（会研究=可后训练行为）；开源 7 个月追平（Tongyi 30B-A3B）；**引用幻觉 3-13% URL 编造且引用越多越不可信**；发布前 Wayback 校验
+- Agent 失忆+Deep Research（12-01~02）：compaction 不对称损失（磁盘活对话死）+五解药+SessionStart 重注入=流程级防御；浏览≠研究 15× token、token 解释 80% 方差、Kimi 纯 RL、引用幻觉 3-13% 越引越不可信→发布前 Wayback 校验
+- A2UI 输出层协议战争（12-03）：**UI=带鼠标的函数调用**（userAction≡tool call+interrupt 断点续跑=HITL 协议语义）；载荷战争 A2UI vs MCP Apps SEP-1865 vs ChatKit、协议栈 MCP/A2A/AG-UI 合拢；**信任反转——不可信 HTML 走进可信宿主，consent 必须发生在像素层**（UI 仿冒/带鼠标的注入/updateModelContext 回流）；SLM 发 schema=UI 成本沿小模型曲线下行；与 AGENTS.md 分发互补成「双向分发」两翼
 
 ---
 
@@ -101,12 +101,12 @@
 
 | 日期 | 主题 | 核心 |
 |------|------|------|
-| 12-02 | Deep Research 智能体 | 浏览≠研究；15× token；引用幻觉 3-13%；Kimi 纯 RL |
-| 12-01 | Agent 失忆与 compaction | 不对称损失磁盘活对话死；五解药；SessionStart 重注入 |
+| 12-03 | A2UI 生成式界面协议 | UI=带鼠标的函数调用；信任反转；双向分发两翼 |
+| 12-01~02 | Agent 失忆+Deep Research | 五解药+重注入；浏览≠研究 15× token；引用幻觉 3-13% |
 | 11-29~30 | CoT 忠实性/稀疏注意力 | 思考-答案裂缝 87.5/28.6%；1.6% 访问付 100% 钱 |
 
 
-> 11-08 及更早研究全量见 catalyst-research/ 与归档（08-24 起 87 项 untracked，含 12-01~02 笔记；仓独立 .git，上次 commit 11-04 f6a146a）
+> 11-08 及更早研究全量见 catalyst-research/ 与归档（08-24 起 88 项 untracked，含 12-01~03 笔记；仓独立 .git，上次 commit 11-04 f6a146a）
 
 ---
 
@@ -156,4 +156,4 @@ A2A（150+ 组织/LF AAIF）· MCP（97M+ 下载，stateless core）· memorywir
 | memory/archive-insights-001-055.md / -129-180.md / -181-262.md | insight 编号段 |
 | memory/archive-2026-07~10 系列 | 历史日节与 cycle 归档 |
 | memory/github-trending-analysis-*.md | trending 报告 |
-| catalyst-research/exploration-notes/ | 150+ 深研笔记（08-24 起 87 项 untracked 待批量 commit） |
+| catalyst-research/exploration-notes/ | 150+ 深研笔记（08-24 起 88 项 untracked 待批量 commit） |
