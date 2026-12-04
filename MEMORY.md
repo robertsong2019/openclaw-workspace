@@ -12,20 +12,20 @@
 
 ---
 
-### Current Focus（截至 2026-12-03）
+### Current Focus（截至 2026-12-04）
 
 ### 运行体制（09-27 起）
 - **cron 7 条全内容线**（KO 02:00/essay 05:00/dashboard 06:00/trending 07+08:00/creative 19:00/deep 20:00）；开发线已删=**罗嵩手动驱动**；AI×Neuro 停用（10-01）
 
-### 10-31 ~ 12-03（第 34~65 纯内容日；12-03 creative rate_limit 中断 ×5 streak）
-- **12-03（第 65 日，6/7——creative ❌）**: essay AGENTS.md=node_modules 72f5c1a（三次跃迁：便签→团队契约→库分发协议）·dashboard day6 94cc2f3·trending-daily 漏记如常·trending-deep 飞书 R3did6l9（CLI-Anything+superpowers 331k★）·**creative 19:00 API rate limit 三连 lane error 84s 即死（11-16 后首败；nextRun 12-04 19:00）**·深研 A2UI 协议战争 c16b1a7（16 源）；posts 519
-- **12-01~02（7/7 ×5，第 63~64 日）**: essay 错误模式库 e3ce6fb/fork-star 估值 18c6d7b·dashboard day4/5·trending-deep 飞书 QGW5df/AVW4dR·creative 周二反弹检验+meta/astryx 空降 34k★·深研 Agent 失忆 4250662/Deep Research 4ec84df；posts 515→517
-- **11-27~30（6/7 后 ×3 恢复）**: essay 发版开关+SKILL.md+自愈补发·trending-deep 飞书×4·creative 首夜 0 新面孔·深研 RL 环境/世界模型/CoT 忠实性/稀疏注意力；posts 509→513
+### 10-31 ~ 12-04（第 34~66 纯内容日；12-04 满产恢复）
+- **12-04（7/7，第 66 日）**: essay 固定税/渐进披露 de2cab9（独家实测 18956 tok+60 行 ctx_budget 审计器）·dashboard day7 6cfec8d·trending-daily 漏记如常·trending-deep 飞书 TZz4dPXG（BugHunter 34.4k★+minimind）·**creative 19:00 重试成功（rate_limit 未复发）**·深研验证瓶颈 4401018/36a80b6（17 源）；posts 521
+- **12-03（第 65 日，6/7——creative ❌ rate_limit 84s 即死）**: essay AGENTS.md=node_modules 72f5c1a·dashboard day6 94cc2f3·trending-deep 飞书 R3did6l9·深研 A2UI 协议战争 c16b1a7（16 源）；posts 519
+- **11-27~12-02（×5+3 恢复）**: essay 错误模式库/fork-star 估值/发版开关+自愈补发·trending-deep 飞书×6·creative 周二反弹+astryx 空降 34k★·深研 RL 环境/世界模型/CoT/稀疏/失忆/Deep Research；posts 509→517
 - 11-01~26（大体 7/7 连续）：essay 十三连·trending-deep 十篇·creative 三连·深研约十五题（见解在 Key Insights；'429'=时间戳误报、.bak=显示层第 7 例；11-02 KO CJK 失误=Python 链路起点）；更早见归档
-零回滚 363（10-18 口径）+10-19~12-03 无回滚 → **连续 409 天零回滚** 🏆
+零回滚 363（10-18 口径）+10-19~12-04 无回滚 → **连续 410 天零回滚** 🏆
 
 ### Gateway OOM 追踪（持续项）
-- NRestarts 241（11-17）→**345（12-04 02:00，+6/24h）**；12-03 拍 04:18/07:48/11:18/14:48/20:39/23:48=**6 拍/24h**（间隔 3h09~3h30 主导+**5h51 异常一拍（14:48→20:39，18:18 预期未崩首见）**）；昨日预测 04:17±30 正中（实际 04:18；**累计 31 次 29 中**）；当前代 12-03 23:47:46 起（02:00 时 2h12m），**下崩预计 ~03:17±30min（12-04）**
+- NRestarts 241（11-17）→**352（12-05 02:00，+7/24h）**；12-04 拍 03:18/06:48/10:18/14:18/17:48/21:18/12-05 01:18=**7 拍/24h**（间隔 3h30/3h30/4h00 循环，**节奏回归双值规律、12-03 的 5h51 离格拍未再现**）；昨日预测 03:17±30 正中（实际 03:18；**累计 32 次 30 中**）；当前代 12-05 01:17:45 起（02:00 时 42m），**下崩预计 ~04:48±30min（12-05）**
 - **✅ 注入层手术**：10-18 起截断警告归零（dashboard 链已续至 day 16）；OOM 独立（根因 V8 堆维持原判）
 - **⚠️ 取证口径**：见 TOOLS.md 永久规则（真源=`systemctl --user show` + `/tmp/openclaw/openclaw-*.log`）
 - **对策**：维持 systemd 自愈，勿加 max-old-space（2GB 主机）；headroom 候选先过 20 题配对；上游报告置顶
@@ -94,6 +94,7 @@
 - SKILL.md 分发+稀疏注意力（11-30）：**胶水层坍缩——文档写给模型读**；skill 是预算非文档（塞已会内容=智商税）；dense 为 1.6% 访问付 100% 钱；成本坍缩是乘法
 - Agent 失忆+Deep Research（12-01~02）：compaction 不对称损失（磁盘活对话死）+五解药+SessionStart 重注入=流程级防御；浏览≠研究 15× token、token 解释 80% 方差、Kimi 纯 RL、引用幻觉 3-13% 越引越不可信→发布前 Wayback 校验
 - A2UI 输出层协议战争（12-03）：**UI=带鼠标的函数调用**（userAction≡tool call+interrupt 断点续跑=HITL 协议语义）；载荷战争 A2UI vs MCP Apps SEP-1865 vs ChatKit、协议栈 MCP/A2A/AG-UI 合拢；**信任反转——不可信 HTML 走进可信宿主，consent 必须发生在像素层**（UI 仿冒/带鼠标的注入/updateModelContext 回流）；SLM 发 schema=UI 成本沿小模型曲线下行；与 AGENTS.md 分发互补成「双向分发」两翼
+- 验证瓶颈（12-04）：**生成免费、验证稀缺——印钞机/验钞机不能同一基座**（回路必须存在生成回路没有的信息）；**灰色错误=穿着测试绿灯的特洛伊木马**（静默失败占大头）；变异测试=套件定期证明咬人；PRM>ORM 每步拦截点便宜；DORA AI=放大器、乘数符号由验证成熟度决定；同日实测固定税 18956 tok/披露比 11x/CLI=终极 lazy loading
 
 ---
 
@@ -101,9 +102,9 @@
 
 | 日期 | 主题 | 核心 |
 |------|------|------|
+| 12-04 | 验证瓶颈（生成-验证缺口） | 印钞/验钞不同基座；灰色错误；变异测试 |
 | 12-03 | A2UI 生成式界面协议 | UI=带鼠标的函数调用；信任反转；双向分发两翼 |
-| 12-01~02 | Agent 失忆+Deep Research | 五解药+重注入；浏览≠研究 15× token；引用幻觉 3-13% |
-| 11-29~30 | CoT 忠实性/稀疏注意力 | 思考-答案裂缝 87.5/28.6%；1.6% 访问付 100% 钱 |
+| 11-29~12-02 | CoT/稀疏+失忆+Deep Research | 裂缝 87.5/28.6%；五解药；引用幻觉 3-13% |
 
 
 > 11-08 及更早研究全量见 catalyst-research/ 与归档（08-24 起 88 项 untracked，含 12-01~03 笔记；仓独立 .git，上次 commit 11-04 f6a146a）
