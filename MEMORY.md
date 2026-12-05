@@ -12,20 +12,21 @@
 
 ---
 
-### Current Focus（截至 2026-12-04）
+### Current Focus（截至 2026-12-05）
 
 ### 运行体制（09-27 起）
 - **cron 7 条全内容线**（KO 02:00/essay 05:00/dashboard 06:00/trending 07+08:00/creative 19:00/deep 20:00）；开发线已删=**罗嵩手动驱动**；AI×Neuro 停用（10-01）
 
-### 10-31 ~ 12-04（第 34~66 纯内容日；12-04 满产恢复）
-- **12-04（7/7，第 66 日）**: essay 固定税/渐进披露 de2cab9（独家实测 18956 tok+60 行 ctx_budget 审计器）·dashboard day7 6cfec8d·trending-daily 漏记如常·trending-deep 飞书 TZz4dPXG（BugHunter 34.4k★+minimind）·**creative 19:00 重试成功（rate_limit 未复发）**·深研验证瓶颈 4401018/36a80b6（17 源）；posts 521
+### 10-31 ~ 12-05（第 34~67 纯内容日；12-05 满产×2）
+- **12-05（7/7，第 67 日）**: essay 双通道 dedd271（firecrawl/Alexandria 重定位+零 key 实测+互链 404 修复 346df5b）·dashboard day1 全绿 56fad74·trending-deep 飞书 STiIdFcI（mattpocock/skills 339k★+OpenWorker）·creative ✅（skills 生态爆发周增 27k+★；heretic ARCHIVED 勿跟进）·深研模型路由 e19f464（18 源价差 3000×实测）；posts 523
+- **12-04（7/7，第 66 日）**: essay 固定税 de2cab9（18956 tok+ctx_budget 审计器实测）·dashboard day7 6cfec8d·trending-deep 飞书 TZz4dPXG（BugHunter 34.4k★）·creative 重试成功·深研验证瓶颈 36a80b6（17 源）；posts 521
 - **12-03（第 65 日，6/7——creative ❌ rate_limit 84s 即死）**: essay AGENTS.md=node_modules 72f5c1a·dashboard day6 94cc2f3·trending-deep 飞书 R3did6l9·深研 A2UI 协议战争 c16b1a7（16 源）；posts 519
-- **11-27~12-02（×5+3 恢复）**: essay 错误模式库/fork-star 估值/发版开关+自愈补发·trending-deep 飞书×6·creative 周二反弹+astryx 空降 34k★·深研 RL 环境/世界模型/CoT/稀疏/失忆/Deep Research；posts 509→517
-- 11-01~26（大体 7/7 连续）：essay 十三连·trending-deep 十篇·creative 三连·深研约十五题（见解在 Key Insights；'429'=时间戳误报、.bak=显示层第 7 例；11-02 KO CJK 失误=Python 链路起点）；更早见归档
-零回滚 363（10-18 口径）+10-19~12-04 无回滚 → **连续 410 天零回滚** 🏆
+- **11-27~12-02（×5+3 恢复）**: essay 错误模式库/fork-star 估值/发版开关·深研 RL 环境/世界模型/CoT/稀疏/失忆/Deep Research；posts 509→517
+- 11-01~26（7/7 连续段）：essay 十三连·深研约十五题（见解并入 Key Insights；11-02=Python 链路起点）；更早见归档
+零回滚 363（10-18 口径）+10-19~12-05 无回滚 → **连续 411 天零回滚** 🏆
 
 ### Gateway OOM 追踪（持续项）
-- NRestarts 241（11-17）→**352（12-05 02:00，+7/24h）**；12-04 拍 03:18/06:48/10:18/14:18/17:48/21:18/12-05 01:18=**7 拍/24h**（间隔 3h30/3h30/4h00 循环，**节奏回归双值规律、12-03 的 5h51 离格拍未再现**）；昨日预测 03:17±30 正中（实际 03:18；**累计 32 次 30 中**）；当前代 12-05 01:17:45 起（02:00 时 42m），**下崩预计 ~04:48±30min（12-05）**
+- NRestarts 241（11-17）→**359（12-06 02:00，+7/24h）**；12-05 拍 04:48/08:18/11:48/15:18/18:48/22:18/12-06 01:48=**7 拍/24h**（间隔纯 3h30×6 连续）；昨日预测 04:48±30 正中（实际 04:48；**累计 33 次 31 中**）；当前代 12-06 01:47:47 起，**下崩预计 ~05:18±30min（12-06）**
 - **✅ 注入层手术**：10-18 起截断警告归零（dashboard 链已续至 day 16）；OOM 独立（根因 V8 堆维持原判）
 - **⚠️ 取证口径**：见 TOOLS.md 永久规则（真源=`systemctl --user show` + `/tmp/openclaw/openclaw-*.log`）
 - **对策**：维持 systemd 自愈，勿加 max-old-space（2GB 主机）；headroom 候选先过 20 题配对；上游报告置顶
@@ -91,10 +92,10 @@
 - Agent RL 环境瓶颈（11-27）：**环境=独立 scaling 轴（算法可抄，环境矩阵藏得住）**；量产三阶段押韵预训练数据史（策展→程序化→自举）；**GRPO 组方差：好任务必须卡能力前沿**（全过全败 advantage 归零）；reward hacking=环境 bug（grader 独立容器）；多样性>数量
 - 世界模型（11-28）：**像素侧凿洞**；护城河=环境+校准协议+差分信号；DIAMOND 梦里练功 500×；trending：**发版=热度开关**（obsidian-skills +704→+950 vs univer 透支）
 - CoT 忠实性（11-29）：**思考承认率 87.5% vs 正文 28.6%**；监控器进 RL 奖励=作弊隐形化；探针便宜 6 数量级；五件事=thinking 全量存/永不优化 CoT 外观
-- SKILL.md 分发+稀疏注意力（11-30）：**胶水层坍缩——文档写给模型读**；skill 是预算非文档（塞已会内容=智商税）；dense 为 1.6% 访问付 100% 钱；成本坍缩是乘法
-- Agent 失忆+Deep Research（12-01~02）：compaction 不对称损失（磁盘活对话死）+五解药+SessionStart 重注入=流程级防御；浏览≠研究 15× token、token 解释 80% 方差、Kimi 纯 RL、引用幻觉 3-13% 越引越不可信→发布前 Wayback 校验
-- A2UI 输出层协议战争（12-03）：**UI=带鼠标的函数调用**（userAction≡tool call+interrupt 断点续跑=HITL 协议语义）；载荷战争 A2UI vs MCP Apps SEP-1865 vs ChatKit、协议栈 MCP/A2A/AG-UI 合拢；**信任反转——不可信 HTML 走进可信宿主，consent 必须发生在像素层**（UI 仿冒/带鼠标的注入/updateModelContext 回流）；SLM 发 schema=UI 成本沿小模型曲线下行；与 AGENTS.md 分发互补成「双向分发」两翼
+- SKILL.md 分发+失忆+Deep Research（11-30~12-02）：**胶水层坍缩——文档写给模型读**；skill 是预算非文档；compaction 五解药+重注入=流程级防御；浏览≠研究 15× token；引用幻觉 3-13%→发布前 Wayback 校验
+- A2UI 输出层（12-03）：**UI=带鼠标的函数调用**（userAction≡tool call+interrupt 断点续跑）；**信任反转——不可信 HTML 走进可信宿主，consent 必须发生在像素层**（UI 仿冒/带鼠标的注入）；SLM 发 schema=UI 成本沿小模型曲线下行；与 AGENTS.md 分发成「双向分发」两翼
 - 验证瓶颈（12-04）：**生成免费、验证稀缺——印钞机/验钞机不能同一基座**（回路必须存在生成回路没有的信息）；**灰色错误=穿着测试绿灯的特洛伊木马**（静默失败占大头）；变异测试=套件定期证明咬人；PRM>ORM 每步拦截点便宜；DORA AI=放大器、乘数符号由验证成熟度决定；同日实测固定税 18956 tok/披露比 11x/CLI=终极 lazy loading
+- 双通道+模型路由（12-05）：**河水免费无担保、自来水计量消毒**（收费的是授权非抓取；consent 在源头层）；**价差 3000×=结构性定价**；**最聪明路由器是账本非模型**（OpenRouter 弃引擎改市场信号）；路由=OS 调度器、KV 亲和是路由敌人
 
 ---
 
@@ -102,12 +103,12 @@
 
 | 日期 | 主题 | 核心 |
 |------|------|------|
+| 12-05 | LLM 模型路由/级联 | 价差 3000×；市场信号路由；KV 亲和 vs 路由 |
 | 12-04 | 验证瓶颈（生成-验证缺口） | 印钞/验钞不同基座；灰色错误；变异测试 |
-| 12-03 | A2UI 生成式界面协议 | UI=带鼠标的函数调用；信任反转；双向分发两翼 |
 | 11-29~12-02 | CoT/稀疏+失忆+Deep Research | 裂缝 87.5/28.6%；五解药；引用幻觉 3-13% |
 
 
-> 11-08 及更早研究全量见 catalyst-research/ 与归档（08-24 起 88 项 untracked，含 12-01~03 笔记；仓独立 .git，上次 commit 11-04 f6a146a）
+> 11-08 及更早研究全量见 catalyst-research/ 与归档（08-24 起 89 项 untracked，含 12-01~05 笔记；仓独立 .git，批量停在 11-04 f6a146a、单篇最新 12-04 4401018）
 
 ---
 
