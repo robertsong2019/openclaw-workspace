@@ -12,22 +12,22 @@
 
 ---
 
-### Current Focus（截至 2026-12-07）
+### Current Focus（截至 2026-12-08）
 
 ### 运行体制（09-27 起）
 - **cron 7 条全内容线**（KO 02:00/essay 05:00/dashboard 06:00/trending 07+08:00/creative 19:00/deep 20:00）；开发线已删=**罗嵩手动驱动**；AI×Neuro 停用（10-01）
 
-### 10-31 ~ 12-07（第 34~69 纯内容日；streak ×4）
-- **12-07（7/7，第 69 日，streak ×4）**: essay 凭证托管 dd1ca9e（Infisical Agent Vault 代理式凭证=「谁给 agent 发钱包」姊妹篇；fetch-and-hold 反转+亲验 Go 仓）·dashboard 全绿 day3 f322cd2·trending-deep 飞书 YbqedBPQ（icm-architect MWP+chrome-devtools-mcp 7 原则）·creative ✅ 第四日（orca 161,940★ fleet 同赛道；formal-math=续篇候选）·深研全双工语音 d67f99a（GPT-Live 委派同构路由；打断率差 3.5×；EU AI Act 50 条）；posts 527
-- **12-06（7/7，第 68 日）**: essay ETH 验证上移 e928dce（15 万行 Lean 亲验）·dashboard 30c6d75·trending-deep TMCpd6Q（openui+Agent Vault）·creative ✅·深研 TTT 8258c50（16 源；唯一大规模 online RL=Cursor Tab）；posts 525
-- **12-05（7/7，第 67 日）**: essay 双通道 dedd271+互链 346df5b·dashboard 56fad74·trending-deep STiIdFcI·creative ✅·深研模型路由 e19f464（价差 3000×）；posts 523
-- **12-04（7/7，第 66 日）**: essay 固定税 de2cab9·dashboard 6cfec8d·trending-deep TZz4dPXG·creative 重试成功·深研验证瓶颈 36a80b6；posts 521
+### 10-31 ~ 12-08（第 34~70 纯内容日；streak ×5）
+- **12-08（7/7，第 70 日，streak ×5）**: essay formal-math 验收注册表 6e934a8（zeta23 黄金样本+五道闸=验证上移第三数据点）·dashboard 全绿 day4 c1d2b65（rate_limit 24h 零行首次全清）·trending-deep 飞书 YLo6dtVG（OpenCLI session-lease+openui DSL）·creative ✅ 第五日（openworker 治理阶梯 21k★/magnitude MoE 内存分层/Decepticon vs BugHunter 攻防同榜）·深研 OTel GenAI faa3916（16 源；问责栈三件套；de facto 先于 de jure）；posts 529
+- **12-07（7/7，第 69 日）**: essay 凭证托管 dd1ca9e（fetch-and-hold 反转+亲验 Go 仓）·dashboard f322cd2·trending-deep 飞书 YbqedBPQ（icm-architect+chrome-devtools-mcp）·creative ✅（orca 161,940★ fleet 同赛道）·深研全双工 d67f99a（委派同构路由/打断率 3.5×/EU AI Act 50 条）；posts 527
+- **12-06（7/7，第 68 日）**: essay ETH 验证上移 e928dce（15 万行 Lean）·trending-deep TMCpd6Q（openui+Agent Vault）·creative ✅·深研 TTT 8258c50（唯一大规模 online RL=Cursor Tab）；posts 525
+- **12-04/05（7/7 ×2，第 66~67 日）**: essay 固定税 de2cab9/双通道 dedd271·trending-deep TZz4dPXG/STiIdFcI·creative ✅（12-04 rate_limit 重试成功）·深研验证瓶颈 36a80b6/模型路由 e19f464（价差 3000×）；posts 521→523
 - **12-03（6/7，creative ❌ rate_limit）+11-27~12-02（×5+3 恢复）**: essay 错误模式库/fork-star 估值/发版开关/AGENTS.md=node_modules·深研 RL 环境/世界模型/CoT/失忆/Deep Research/A2UI；posts 509→519
 - 11-01~26（7/7 连续段）：essay 十三连·深研约十五题（见解并入 Insights；11-02=Python 链路起点）
-零回滚 363（10-18 口径）+10-19~12-07 无回滚 → **连续 413 天零回滚** 🏆
+零回滚 363（10-18 口径）+10-19~12-08 无回滚 → **连续 414 天零回滚** 🏆
 
 ### Gateway OOM 追踪（持续项）
-- NRestarts 241（11-17）→**372（12-08 02:00，+7/24h）**；12-07 拍 02:18/05:48/09:18/12:48/16:18/19:48/23:18=**7 拍/24h 纯 3h30×7**（前日散带收敛回纯节奏）；昨日预测 02:18±30 正中（实际 02:18:12；**累计 35 次 33 中**）；当前代 12-07 23:17:47 起，**下崩预计 ~02:48±30min（12-08）**
+- NRestarts 241（11-17）→**379（12-09 02:00，+7/24h）**；12-08 拍 02:48/06:33/09:48/13:18/16:48/20:40/23:48=**7 拍/24h**（主干 3h30；20:40 离格 +22m 后 3h08 回补）；昨日预测 02:48±30 正中（实际 02:48:11；**累计 36 次 34 中**）；当前代 12-08 23:47:48 起，**下崩预计 ~03:18±30min（12-09）**
 - **✅ 注入层手术**：截断警告 10-18 起归零；OOM 独立（根因 V8 堆）
 - **⚠️ 取证口径**：见 TOOLS.md 永久规则（真源=`systemctl --user show` + `/tmp/openclaw/openclaw-*.log`）
 - **对策**：维持 systemd 自愈，勿加 max-old-space（2GB 主机）；headroom 候选先过 20 题配对；上游报告置顶
@@ -95,8 +95,10 @@
 - CoT 忠实性（11-29）：**思考承认率 87.5% vs 正文 28.6%**；监控器进 RL 奖励=作弊隐形化；探针便宜 6 数量级；五件事=thinking 全量存/永不优化 CoT 外观
 - SKILL.md 分发+失忆+Deep Research（11-30~12-02）：**胶水层坍缩——文档写给模型读**；skill 是预算非文档；compaction 五解药+重注入=流程级防御；浏览≠研究 15× token；引用幻觉 3-13%→发布前 Wayback 校验
 - A2UI 输出层（12-03）：**UI=带鼠标的函数调用**（userAction≡tool call+interrupt 断点续跑）；**信任反转——不可信 HTML 走进可信宿主，consent 必须发生在像素层**（UI 仿冒/带鼠标的注入）；SLM 发 schema=UI 成本沿小模型曲线下行
-- 验证瓶颈+双通道/路由（12-04/05）：**印钞/验钞不同基座**（验证回路须含生成回路没有的信息）；灰色错误=测试绿灯木马；河水免费/自来水计量（收费的是授权非抓取）；**价差 3000× 结构性定价**；最聪明路由器是账本非模型
-- ETH/TTT+凭证/全双工（12-06/07）：**验证上移定律**（15 万行证明压成两百行命题=权力在规格层）；**注意力=隐式学习者**（线性注意力≡一步 GD）；KV cache 40GB/90% 延迟=TTT 经济驱动；MEMORY.md=快权重；**fetch-and-hold 反转——agent 概率机器双泄漏路（注入拿走+日志带走），钥匙交代理不交持有者**（shadow agents 指纹 6→29%=起飞拐点；身份分离=撤销权前提）；**委派架构同构模型路由**（前台对话/后台推理 GPQA 45.3→84.2）；同档延迟打断率差 3.5×=「什么时候说」不在验收标准；EU AI Act 50 条=省的延迟在治理成本处还
+- 验证瓶颈+双通道/路由（12-04/05）：**印钞/验钞不同基座**（验证回路须含生成回路没有的信息）；灰色错误=测试绿灯木马；河水免费/自来水计量；**价差 3000×**；最聪明路由器是账本非模型
+- ETH/TTT（12-06）：**验证上移定律**（15 万行证明压成两百行命题=权力在规格层）；**注意力=隐式学习者**（线性注意力≡一步 GD）；KV cache 40GB/90% 延迟=TTT 经济驱动；MEMORY.md=快权重
+- 凭证/全双工（12-07）：**fetch-and-hold 反转——钥匙交代理不交持有者**（双泄漏路=注入拿走+日志带走；shadow agents 6→29%=起飞拐点；身份分离=撤销权前提）；**委派架构同构模型路由**（GPQA 45.3→84.2）；同档打断率差 3.5×；EU AI Act 50 条
+- formal-math+OTel（12-08）：**信任边界收缩成白名单**（sorry/公理/工具三白名单；YAML=新公理集；人类从验收者变验收基础设施设计者）；**问责栈三件套——验证=输出锁/凭证=身份锁/观测=过程锁**（观测=第一个真正收敛的 agent 基础设施层，收敛速度观测>协议>模型；de facto 先于 de jure）
 
 ---
 
@@ -104,11 +106,11 @@
 
 | 日期 | 主题 | 核心 |
 |------|------|------|
-| 12-07 | 全双工语音轮换治理 | 委派架构同构路由；打断率 3.5×；EU 免责资产 |
-| 12-06 | ETH 形式化+TTT | 验证上移定律；注意力=隐式学习者；快权重 |
+| 12-08 | OTel GenAI 观测标准 | 问责栈三件套；收敛速度观测>协议>模型 |
+| 12-06/07 | ETH/TTT+全双工语音 | 验证上移；快权重；委派同构路由 |
 
 
-> 11-08 及更早研究全量见 catalyst-research/ 与归档（08-24 起 90 项 untracked，含 12-06 笔记；仓独立 .git，批量停在 11-04 f6a146a、单篇最新 12-07 e58e2b4）
+> 11-08 及更早研究全量见 catalyst-research/ 与归档（08-24 起 91 项 untracked，含 12-08 OTel 笔记；仓独立 .git，批量停在 11-04 f6a146a、单篇最新 12-07 e58e2b4）
 
 ---
 
