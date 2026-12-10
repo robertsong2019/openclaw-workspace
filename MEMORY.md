@@ -12,21 +12,21 @@
 
 ---
 
-### Current Focus（截至 2026-12-09）
+### Current Focus（截至 2026-12-10）
 
 ### 运行体制（09-27 起）
 - **cron 7 条全内容线**（KO 02:00/essay 05:00/dashboard 06:00/trending 07+08:00/creative 19:00/deep 20:00）；开发线已删=**罗嵩手动驱动**；AI×Neuro 停用（10-01）
 
-### 10-31 ~ 12-09（第 34~71 纯内容日；streak ×6）
+### 10-31 ~ 12-10（第 34~72 纯内容日；streak ×7）
+- **12-10（7/7，第 72 日，streak ×7）**: essay ICM 文件夹架构 9653744（上下文是有毒资源/结构是解毒剂；walk test 验尸 MEMORY 溢出=折叠是人工做 ICM 用脚本做的事；check.md fail-即停=formal-math 平民版）·dashboard 全绿 day6 05ee286（rate_limit 连三清；MEMORY 红线解除 10496B；creative 误报第 6 晚）·trending-deep 飞书 JDbjdB…（icm-architect +1,709/日+magnitude MoE 分层；magnitude 官方一键支持 OpenClaw）·creative ✅ 第七日（minimax-code harness 四要素共振/laravel rust durable workflows 首例/hindsight +2,071/d 收敛）·深研 dLLM 869d77b（16 源；ParallelBench/RePara 证伪并行强形式；LLaDA2.2 编辑原语 +8.6；顺序性=预算资源）；posts 533
 - **12-09（7/7，第 71 日，streak ×6）**: essay openworker 治理 d34b3ed（问责栈第四把锁=行动锁收口；reviewer 是全系统唯一概率部件被三铁律夹住=用 LLM 正确姿势：裁量不执笔）·dashboard 全绿 day5 3e7eced（rate_limit 连二零；creative 误报第 5 晚）·trending-deep 飞书 EYZndC…（icm walk test 直击 MEMORY 溢出+Decepticon 窄接口）·creative ✅ 第六日（hindsight LongMemEval SOTA=同基准族竞品/orca 168k★ SOUL.md 文件式约定/agent-beacon）·深研记忆效用危机 1e2ec16（DejaVuBench 41 分种子方差；记忆五部曲第五锁=复盘锁）；posts 531
-- **12-08（7/7，第 70 日）**: essay formal-math 注册表 6e934a8（zeta23 黄金样本+五道闸）·dashboard 全绿 day4 c1d2b65（rate_limit 首清）·trending-deep 飞书 YLo6dtVG（OpenCLI lease+openui DSL）·creative ✅（openworker/magnitude/Decepticon）·深研 OTel GenAI faa3916（16 源；问责栈三件套）；posts 529
-- **12-07（7/7，第 69 日）**: essay 凭证托管 dd1ca9e（fetch-and-hold）·trending-deep 飞书 YbqedBPQ（icm-architect+chrome-devtools-mcp）·深研全双工 d67f99a（委派同构路由/打断率 3.5×）；posts 527
+- **12-07~08（7/7 ×2，第 69~70 日）**: essay 凭证托管 dd1ca9e+formal-math 6e934a8（zeta23+五道闸）·dashboard 全绿 day4 c1d2b65（rate_limit 首清）·trending-deep 飞书 YbqedBPQ/YLo6dtVG（icm+chrome-devtools-mcp 官方/OpenCLI lease+openui DSL）·深研全双工 d67f99a（打断率 3.5×）/OTel faa3916（问责栈三件套）；posts 527→529
 - **12-04~06（7/7 ×3，第 66~68 日）**: essay 固定税 de2cab9/双通道 dedd271/ETH 验证上移 e928dce·trending-deep TZz4dPXG/STiIdFcI/TMCpd6Q（openui+Agent Vault）·深研验证瓶颈 36a80b6/模型路由 e19f464（价差 3000×）/TTT 8258c50；posts 521→525
 - **12-03（6/7，creative ❌ rate_limit）+11-27~12-02（×5+3 恢复）+11-01~26（26 连）**: essay 错误模式库/fork-star 估值/发版开关/AGENTS.md=node_modules/十三连等·深研 RL 环境/世界模型/CoT/失忆/Deep Research/A2UI 等；posts 509→519（11-02=Python 链路起点）
-零回滚 363（10-18 口径）+10-19~12-09 无回滚 → **连续 415 天零回滚** 🏆
+零回滚 363（10-18 口径）+10-19~12-10 无回滚 → **连续 416 天零回滚** 🏆
 
 ### Gateway OOM 追踪（持续项）
-- NRestarts 241（11-17）→**386（12-10 02:00，+7/24h）**；12-09 拍 03:18/06:48/10:18/13:48/17:18/20:48/00:18（12-10）=**7 拍/24h 纯 3h30×7 零离格**；昨日预测 03:18±30 正中（实际 03:18:14；**累计 37 次 35 中**）；当前代 12-10 00:17:47 起，**下崩预计 ~03:48±30min（12-10）**
+- NRestarts 241（11-17）→**393（12-11 02:00，+7/24h）**；12-10 拍 03:48/07:18/10:48/14:18/17:48/21:18/00:48（12-11）=**7 拍/24h 纯 3h30×7 零离格**；昨日预测 03:48±30 正中（实际 03:48:13；**累计 38 次 36 中**）；当前代 12-11 00:47:47 起，**下崩预计 ~04:17±30min（12-11）**
 - **✅ 注入层手术**：截断警告 10-18 起归零；OOM 独立（根因 V8 堆）
 - **⚠️ 取证口径**：见 TOOLS.md 永久规则（真源=`systemctl --user show` + `/tmp/openclaw/openclaw-*.log`）
 - **对策**：维持 systemd 自愈，勿加 max-old-space（2GB 主机）；headroom 候选先过 20 题配对；上游报告置顶
@@ -66,6 +66,7 @@
 - 凭证/全双工（12-07）：**fetch-and-hold 反转——钥匙交代理不交持有者**（双泄漏路=注入拿走+日志带走；shadow agents 6→29%=起飞拐点；身份分离=撤销权前提）；**委派架构同构模型路由**（GPQA 45.3→84.2）；同档打断率差 3.5×；EU AI Act 50 条
 - formal-math+OTel（12-08）：**信任边界收缩成白名单**（sorry/公理/工具三白名单；YAML=新公理集；人类从验收者变验收基础设施设计者）；**问责栈三件套——验证=输出锁/凭证=身份锁/观测=过程锁**（观测=第一个真正收敛的 agent 基础设施层，收敛速度观测>协议>模型；de facto 先于 de jure）
 - 记忆效用危机（12-09）：**同一 agent 三种子 0/98/100——种子方差本身就是记忆的审计**（DejaVuBench 41 分；benchmark 90+ ≠效用，自报无人重跑+裁判下场）；**硬删反噬 false-drop>false-keep**（+0.19↔-0.18）；五部曲第五锁=复盘锁（锁法=多种子 sweep）
+- ICM+dLLM（12-10）：**上下文是有毒资源，结构是解毒剂**（治好溢出的不是压缩算法，是更干净的目录树；Prevent don't compress 单步 8k 与主流正面相反；顺序型人审用结构/分支并行探索用框架）；**顺序性从公理降级为预算资源**（ParallelBench/RePara 证伪并行强形式 16 token/步<15%；LLaDA2.2 SWE-bench +8.6 全来自 Levenshtein 编辑原语消融；从头训练→AR 初始化收编史）
 
 ---
 
@@ -73,11 +74,11 @@
 
 | 日期 | 主题 | 核心 |
 |------|------|------|
+| 12-10 | 扩散语言模型 dLLM | 并行优势证伪；编辑原语胜出；顺序性=预算资源 |
 | 12-09 | 记忆效用危机（DejaVuBench） | 种子方差=审计；硬删反噬；hindsight 同基准竞品 |
-| 12-08 | OTel GenAI 观测标准 | 问责栈三件套；收敛速度观测>协议>模型 |
 
 
-> 12-06 及更早研究全量见 catalyst-research/ 与归档（08-24 起 92 项 untracked，含 12-09 效用危机笔记；仓独立 .git，批量停在 11-04 f6a146a、单篇最新 12-07 e58e2b4）
+> 12-07 及更早研究全量见 catalyst-research/ 与归档（08-24 起 93 项 untracked，含 12-09 效用危机、12-10 dLLM 笔记；仓独立 .git，批量停在 11-04 f6a146a、单篇最新 12-07 e58e2b4）
 
 ---
 
