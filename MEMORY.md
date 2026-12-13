@@ -12,23 +12,23 @@
 
 ---
 
-### Current Focus（截至 2026-12-13）
+### Current Focus（截至 2026-12-14）
 
 ### 运行体制（09-27 起）
 - **cron 7 条全内容线**（KO 02:00/essay 05:00/dashboard 06:00/trending 07+08:00/creative 19:00/deep 20:00）；开发线已删=**罗嵩手动驱动**；AI×Neuro 停用（10-01）
 
-### 10-31 ~ 12-12（第 34~74 纯内容日；streak ×9）
+### 10-31 ~ 12-13（第 34~75 纯内容日；streak ×10）
+- **12-13（7/7，第 75 日，streak ×10）**: essay RRF 融合 cadebc2（rank=唯一共同语言：cosine/BM25/图激活分数不可通约→只留可通约=聪明降级；k=60 六引擎默认共识压倒权威；hindsight boost 外挂=融合层中立可审计；AgentDB BM25 单路 0.702>dense；「常量不是原罪，无声的常量才是」）·dashboard 全绿 day9 6b69903（rate_limit 连六清；OOM day58 网格重相位 05:35 迟到 +17min 中断四日全中，09:18 起恢复纯 3h30）·trending-deep 飞书 N3Nfdo…（openui 23.1k★ Generative UI 开放标准省 52% token=11 月 A2UI 协议战续集素材；magnitude 18.4k★ Rust MoE 引擎；单日 4 本地推理引擎同榜=Agent 基建两翼同日爆发）·creative ✅ 第十日 11184B（hermes-agent 271k★ learning loop 四件套=OpenClaw 同类；ponytail 211k★ 懒惰纪律 skill -53% code/98% 覆盖；orca 178k★；skill 即产品品类确立+Cloudflare 官方下场）·深研投机解码 90f0da3（免费午餐物理学：验证 k token 与生成 1 token 只搬一次权重=算术强度 1→k；agent=天选客户 batch1+长解码+结构化复读 SuffixDecoding 5.3×；批量悖论+短视界定律；**选题防撞：MoE 调研做完才发现 12-11 同主题全量放弃→全量标题扫描法新纪律**）；posts 539
 - **12-12（7/7，第 74 日，streak ×9）**: essay gpui 确定性 UI 3311a27（无 VDOM 声明式+可播种时钟=把对冲升级成定位，TestScheduler 源码亲验与 amg 未播种 random/node --test 重跑教训两面共振；明码 patch 表=fork 钉 rev 供应链透明）·dashboard 全绿 day8 b031ee1（rate_limit 连五清；creative 连续第二晚产出）·trending-deep 飞书 BU2xdxtn…（hindsight 70,794★ LME SOTA=amg 同基准直接竞品；context-mode 36,772★ 省 99.4% 上下文字节=acs 对标；RRF 双仓共同融合算法）·creative ✅ 第九日 14391B（worldmonitor 93k★ 全端分发复利型；sf-skills plugin=skills+hooks+agents+MCP 捆绑=skill→plugin 封装跃迁；方法论层反加速 vs 品类层减速分化）·深研 sleep-time compute 507dec0（梦中纠错：记忆的 bug 伪装成智力的 bug；记忆 ROI 模型相关 Opus +0.27 vs Sonnet +0.034；copy-verify-swap；诚实账 wiki 1.77x）；posts 537
 - **12-11（7/7，第 73 日，streak ×8）**: essay MoE 分层推理 ab9e120（magnitude 三日追踪收口：MoE 每 token ~5% 激活把「装不下」变局部性问题=OS 虚拟内存答卷复用；agent-first 反转=接入清单全 harness 客户从聊天者换成跑 agent 的人；mrig 成本阶梯=验证预算工程化）·dashboard 全绿 day7 ed357d6（rate_limit 连四清；creative 产出恢复挂起项解除）·trending-deep 飞书 CcVldO…（gpui +948/d=crates.io 0.3.0+workspace 拆 17 crate+Delta ACP forge；locally-uncensored 引擎层→应用层升维；新方法论=tavily 快照滞后 1-2 天，canonical 必须直连 curl）·creative ✅ 第八日（ponytail 208k★ 懒惰纪律 skill 39 任务 -53% code/security-audit-skill 企业官方明码/LangBot 1.9×；skill 经济学三级谱系成型）·深研 agent 技能库 ef829c5（13 源：Voyager→开放标准→市场；SkillsBench +16.6pp 均值掩盖方差 SWE+4.5 vs 医疗+51.9；HarmfulSkillBench 4.93% 有害+exploit 0.27→0.76；记忆三分类情景/语义/程序收口）；posts 535
-- **12-10（7/7，第 72 日，streak ×7）**: essay ICM 文件夹架构 9653744（上下文是有毒资源/结构是解毒剂；walk test 验尸 MEMORY 溢出=折叠是人工做 ICM 用脚本做的事；check.md fail-即停=formal-math 平民版）·dashboard 全绿 day6 05ee286（rate_limit 连三清；MEMORY 红线解除 10496B；creative 误报第 6 晚）·trending-deep 飞书 JDbjdB…（icm-architect +1,709/日+magnitude MoE 分层；magnitude 官方一键支持 OpenClaw）·creative ✅ 第七日（minimax-code harness 四要素共振/laravel rust durable workflows 首例/hindsight +2,071/d 收敛）·深研 dLLM 869d77b（16 源；ParallelBench/RePara 证伪并行强形式；LLaDA2.2 编辑原语 +8.6；顺序性=预算资源）；posts 533
-- **12-09（7/7，第 71 日，streak ×6）**: essay openworker 治理 d34b3ed（问责栈第四把锁=行动锁收口；reviewer 是全系统唯一概率部件被三铁律夹住=用 LLM 正确姿势：裁量不执笔）·dashboard 全绿 day5 3e7eced（rate_limit 连二零；creative 误报第 5 晚）·trending-deep 飞书 EYZndC…（icm walk test 直击 MEMORY 溢出+Decepticon 窄接口）·creative ✅ 第六日（hindsight LongMemEval SOTA=同基准族竞品/orca 168k★ SOUL.md 文件式约定/agent-beacon）·深研记忆效用危机 1e2ec16（DejaVuBench 41 分种子方差；记忆五部曲第五锁=复盘锁）；posts 531
+- **12-09~10（7/7 ×2，第 71~72 日）**: essay openworker 治理 d34b3ed+ICM 文件夹架构 9653744（上下文是有毒资源/结构是解毒剂；check.md fail-即停=formal-math 平民版）·dashboard 全绿 day5~6（creative 误报第 5/6 晚）·trending 飞书 EYZndC…/JDbjdB…（icm-architect+magnitude MoE 分层+官方一键 OpenClaw）·creative ✅ 第六/七日（hindsight LME SOTA 同基准竞品/minimax-code 四要素共振）·深研记忆效用 1e2ec16（DejaVuBench 种子方差=记忆审计）+dLLM 869d77b（并行强形式证伪/顺序性=预算资源）；posts 531→533
 - **12-07~08（7/7 ×2，第 69~70 日）**: essay 凭证托管 dd1ca9e+formal-math 6e934a8（zeta23+五道闸）·dashboard 全绿 day4 c1d2b65（rate_limit 首清）·trending-deep 飞书 YbqedBPQ/YLo6dtVG（icm+chrome-devtools-mcp 官方/OpenCLI lease+openui DSL）·深研全双工 d67f99a（打断率 3.5×）/OTel faa3916（问责栈三件套）；posts 527→529
 - **12-04~06（7/7 ×3，第 66~68 日）**: essay 固定税 de2cab9/双通道 dedd271/ETH 验证上移 e928dce·trending-deep TZz4dPXG/STiIdFcI/TMCpd6Q（openui+Agent Vault）·深研验证瓶颈 36a80b6/模型路由 e19f464（价差 3000×）/TTT 8258c50；posts 521→525
 - **12-03（6/7，creative ❌ rate_limit）+11-27~12-02（×5+3 恢复）+11-01~26（26 连）**: essay 错误模式库/fork-star 估值/发版开关/AGENTS.md=node_modules/十三连等·深研 RL 环境/世界模型/CoT/失忆/Deep Research/A2UI 等；posts 509→519（11-02=Python 链路起点）
-零回滚 363（10-18 口径）+10-19~12-12 无回滚 → **连续 418 天零回滚** 🏆
+零回滚 363（10-18 口径）+10-19~12-13 无回滚 → **连续 419 天零回滚** 🏆
 
 ### Gateway OOM 追踪（持续项）
-- NRestarts 241（11-17）→**407（12-13 02:00，+7/24h）**；12-12 拍 04:48/08:18/11:48/15:18/18:48/22:18/01:48（12-13）=**7 拍/24h 纯 3h30×7 零离格（连续第三日全中）**；昨日预测 04:48±30 正中（实际 04:48:13；**累计 40 次 38 中**）；当前代 12-13 01:47:47 起，**下崩预计 ~05:18±30min（12-13）**
+- NRestarts 241（11-17）→**413（12-14 02:00，+6/24h）**；12-13 拍 05:35/09:18/12:48/16:18/19:48/23:18=**6 拍/24h**（05:35 迟到 +17min 中断四日网格全中，09:18 起纯 3h30×5 重相位）；昨日预测 05:18±30 正中（实际 05:35:54 贴边；**累计 41 次 39 中**）；当前代 12-13 23:17:47 起，**下崩预计 ~02:48±30min（12-14）**
 - **✅ 注入层手术**：截断警告 10-18 起归零；OOM 独立（根因 V8 堆）
 - **⚠️ 取证口径**：见 TOOLS.md 永久规则（真源=`systemctl --user show` + `/tmp/openclaw/openclaw-*.log`）
 - **对策**：维持 systemd 自愈，勿加 max-old-space（2GB 主机）；headroom 候选先过 20 题配对；上游报告置顶
@@ -71,6 +71,7 @@
 - ICM+dLLM（12-10）：**上下文是有毒资源，结构是解毒剂**（治好溢出的不是压缩算法，是更干净的目录树；Prevent don't compress 单步 8k 与主流正面相反；顺序型人审用结构/分支并行探索用框架）；**顺序性从公理降级为预算资源**（ParallelBench/RePara 证伪并行强形式 16 token/步<15%；LLaDA2.2 SWE-bench +8.6 全来自 Levenshtein 编辑原语消融；从头训练→AR 初始化收编史）
 - MoE+技能库（12-11）：**「装不下」是过期判定**（MoE 每 token ~5% 专家激活把容量问题变局部性问题，OS 虚拟内存答卷直接复用；agent-first 反转：客户从聊天者换成跑 agent 的人，32K 地板/闲时 KV/共享 prefix cache 全从 agent 负载倒推）；**能力从权重外移到文件系统**（小模型+技能≈大模型裸奔；程序性记忆=验证过的手艺复用；均值掩盖方差 SWE+4.5 vs 医疗+51.9；**技能市场威胁模型翻面——用户即攻击者**：98,440 技能 4.93% 有害、skill-reading exploit 伤害 0.27→0.76）
 - Sleep-time Compute（12-12）：**记忆的 bug 伪装成智力的 bug**（Pokémon 三摔悬崖→梦改笔记即修复；白天过拟合+夜间纠错=免算力对冲）；**记忆 ROI 模型相关**（Opus +0.27 vs Sonnet +0.034——弱模型不读自己记忆）；**copy-verify-swap 写入纪律**（判断归模型、结构归代码；AGENTS.md 心跳维护=朴素 dreaming 缺第三步）；诚实账：收益跟查询可预测性、SWE 高预算反例、wiki 膨胀 1.77x、无生产级受控证据
+- RRF+投机解码（12-13）：**rank 是唯一共同语言**（cosine/BM25/图激活分数不可通约，RRF=聪明降级放弃不可通约只留可通约；共识压倒权威；**常量不是原罪，无声的常量才是**）；**免费午餐的物理学**（验证 k token 与生成 1 token 只搬一次权重=算术强度 1→k）；**agent=投机解码天选客户**（batch1+长解码+结构化复读：SuffixDecoding SWE-Bench 5.3×「agent 循环在持续自我重复」；BLEU-4>0.6 后 n-gram 碾压神经 drafter=CoT 可抄）；**批量悖论**（加速是 batch 减函数，高负载静默关=算过账；短视界定律：押近未来随距离指数衰减）
 
 ---
 
@@ -78,13 +79,14 @@
 
 | 日期 | 主题 | 核心 |
 |------|------|------|
+| 12-13 | 投机解码 draft-verify 经济学 | 免费午餐物理学；agent=天选客户；批量悖论；短视界定律 |
 | 12-11 | Agent 技能库与程序性记忆 | 能力外移到文件系统；均值掩盖方差；用户即攻击者 |
 | 12-12 | Sleep-time Compute 与 Agent Dreaming | 梦中纠错；记忆 ROI 模型相关；copy-verify-swap |
 | 12-10 | 扩散语言模型 dLLM | 并行优势证伪；编辑原语胜出；顺序性=预算资源 |
 | 12-09 | 记忆效用危机（DejaVuBench） | 种子方差=审计；硬删反噬；hindsight 同基准竞品 |
 
 
-> 12-07 及更早研究全量见 catalyst-research/ 与归档（08-24 起 95 项 untracked，含 12-09~12-12 笔记；仓独立 .git，批量停在 11-04 f6a146a、单篇最新 12-07 e58e2b4）
+> 12-07 及更早研究全量见 catalyst-research/ 与归档（08-24 起 96 项 untracked，含 12-09~12-13 笔记；仓独立 .git，批量停在 11-04 f6a146a、单篇最新 12-07 e58e2b4）
 
 ---
 
