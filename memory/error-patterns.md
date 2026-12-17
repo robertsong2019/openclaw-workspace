@@ -255,3 +255,10 @@
 - **根因：** heredoc 外的双引号 commit -m，$ 未转义
 - **修正：** 已推送不改写历史；教训=含 $ 的 commit message 一律单引号或 heredoc 传 -F
 - **出现次数：** 1
+
+### [2026-12-18] essay cron run 覆写当日 daily 文件致 KO 条目丢失
+- **场景：** 12-17 05:00 essay cron 写 memory/2026-12-17.md；该文件已有 02:00 KO 已提交条目（b0fa8b3）
+- **错误：** essay run 用 write 重建整文件，只含自己 05:00 段，把 02:00 KO 条目整段抹掉（12-16 同 run 是含旧内容的追加，12-17 变覆写；工作树丢失但 git 已提交可恢复）
+- **根因：** 写 daily 前未读现文件；write 工具覆写不警告（TOOLS.md「write 创建文件前必 ls-files 验证」规则只防覆写已跟踪文件于 monorepo 层，未防 cron run 间覆写）
+- **修正：** 12-18 02:00 KO 从 b0fa8b3 字节级恢复（/tmp/ko_1218_edit.py，锚点断言）；后续 KO 应检查当日 daily 是否含 02:00 KO 段
+- **出现次数：** 1（家族：12-16 creative 漏记 daily / 本次覆写=写 daily 无读改写纪律第 2 形态）
