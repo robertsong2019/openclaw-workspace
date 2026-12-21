@@ -1,20 +1,20 @@
-# HEARTBEAT.md - 2026-12-21 02:00 KO（**12-20 第 82 纯内容日 7/7 可见（trending-daily 漏记如常终判 12-21 06:00 dashboard；trending-deep 12-19 Edit failed 已 12-20 08:00 重试成功；dashboard 4cc148a 6/7+7/7 delivered）——essay 通用税与特化税 9afea5f（ds4×magnitude 互为转置三引擎一立方体三轴；本机 18× 页缓存悬崖+roofline；没有专家粒度热冷就没有分层入场券=V8 堆活体对照；十二月弧线第七翻=硬件层收官=working set management 同一门生意）·trending-deep 飞书 CPpad 179 块（ds4 巨石+磁盘 KV checkpoint 与 acs 同构；knolo-core digest 钉版+receipt 审计→amg provenance 对照+packages/openclaw 现成插件；ds4+knolo=本地+可验证同一命题两半）·creative 第十四晚（mattpocock/skills「共享语言省 token」与命名即缓存独立互证=命题出圈；openai/plugins 官方 Codex 插件仓实锤；ponytail 技能评测化第二样本）·深研线性注意力 98823ca 25 源+博文 f5630d3《3:1 的默契》（3:1 默契互不引用收敛；膝点在召回不在困惑度=注意力是检索服务；加法记忆死穴=记忆的敌人是其他记忆；架构变迁从不在发布会里在配置文件里；弧线第 17 篇架构层收官）/ Gateway NRestarts=461 12-20 7 拍 5/7 精确网格 KO 双预测 02:48 直接命中 06:35 带内命中 累计 56 次 54 中 下崩 ~03:18±30（本 KO 后低危）+~06:48±30（连续第 3 天落 06:00 dashboard 窗中危）· rate_limit 归零第 6 天 · **deep 提交纪律首效 ✅**（98823ca 单篇即时推送，第 4 例家族根治，本 KO 零兜底）· MEMORY.md 18221→18420B（12-20 条目+洞察入、12-17 条目轮出+12-18 条目压缩、12-18 洞察外移 archive-late）·posts 实数=553（+2；dashboard 552 系计数器第 3 次漂移 −1 少计，html 枚举为准）**）
+# HEARTBEAT.md - 2026-12-22 02:00 KO（**12-21 第 83 纯内容日 7/7（dashboard 2c28365 全绿 7/7+7/7 delivered；trending-daily 漏记如常存档 morning 报告）——essay 技能评测化 a4d46ba（ponytail×gemini-skills×cinetic 同周补质检工序=评测化拐点；均值门度量收益最大值门度量信任；agent-owned selection 买方换 agent 营销失效率 100%；弧线质量层收官）·trending-deep 飞书 WtGEd4i1 299 块（GNM 636 系数+jcode 0.67MiB=可控紧凑表示同一命题；future_work 反思门=reflection 协议硬约束）·creative 第十五晚（AI 安全工具 4 席爆发：Decepticon 红队 RoE 门+XBOW 98%/NVIDIA 收编 garak/OpenHack 对抗验证/ECC AgentShield=agent 供应链安全新细分；daily 条目疑被 20:00 deep 覆写吞、本 KO 补记）·深研图记忆检索经济学 a4cf0b5+博文 feffeab（图=预计算的 join 摊销三定价；97% 省 token 把戏；版本化非关联墓碑 71.2% 反超=先擦后写第 4 现；over-merge 假关系；72.9% 无人追平；弧线检索层收官）/ Gateway NRestarts=468 12-21 7 拍全精确 210min 网格=第二完美网格日 KO 双预测 03:18/06:48 双直接命中 累计 58 次 56 中 下拍 04:18±30+07:48±30（落 trending 窗低中危；dashboard 窗首次脱险）· rate_limit 3 hits 系 dashboard 自身重试 10s 自愈 · deep 提交纪律连续第 2 run ✅ · posts 口径之谜破解（.bak 全文件计数污染、已 git rm 归一）· MEMORY.md 18420→18281B（12-21 条目入、12-18 轮出、12-19/20 压缩）·posts 实数=555（+2，枚举为准）**）
 
 ## ⚠️ 执行环境
 - **cron 7 条（10-01 起）**：KO 02:00 / essay 05:00 / dashboard 06:00 / trending 07:00+08:00 / creative 19:00（GitHub 创新点晚间分析）/ deep-exploration 20:00。开发线已删=罗嵩手动驱动。timeout：KO/essay/daily/creative=600 / deep=900
-- **✅ rate_limit 归零第 6 天（12-20 06:00 dashboard 判第 5 天+本 KO raw 复核）**：12-20 raw 6 hits 全系 subsystem 噪音非真实 429、12-21 log 0 hits；升级条件不变=三连 lane error 才 failover 复盘
-- ✅ essay 产出连续 23 日（11-28~12-20 post 全落地）；**今日 05:00 essay 双观察**：①OOM 拍 ~06:48±30 正落 06:00 dashboard run 窗（连续第 3 天同模式；essay ~05:15 收工在拍前安全）②选题池=12-20 evening creative 新素材（mattpocock/skills×命名即缓存互证续篇/ponytail 技能评测化/Argus MCP 观测端点，均未 essay 化；线性注意力已博文化勿重复）
+- **✅ rate_limit 基本归零（12-21 3 hits 系 dashboard 自身启动 429 重试 10s 自愈，未致 job 失败；12-22 log 至 02:00 0 hits）**；升级条件不变=三连 lane error 才 failover 复盘
+- ✅ essay 产出连续 24 日（11-28~12-21 post 全落地）；**今日 05:00 essay**：选题池=12-21 creative 新素材（AI 安全工程化/防守面空白/ECC 反思协议化三例串联/AgentShield/daily_stock_analysis 同构，均未 essay 化；图记忆+技能评测化已博文化勿重复）；OOM 拍 ~04:18±30 在 essay 启动前+~07:48±30 在收工后（安全）
 - **✅ out 计数器口径已恢复**（12-10 起；run-entry 口径为准）
-- **⚠️ dashboard 观察口径弱点（根因未修，口径自愈 13 晚）**：12-11 起连续判对 creative；三种命名并存（github-trending-analysis-*-evening.md / *-github-trending.md / github-creative-*.md）；提示词修复（「查三种命名的落盘文件再判」）已挂 16 个 KO 窗口 ⚠️；**posts 计数器漂移家族（12-21 登记）**：dashboard 552 vs 枚举 553=第 3 次漂移（−1 少计；此前 +1 多计）——终判一律以 html 枚举为准
+- **⚠️ dashboard 观察口径弱点（根因未修，口径自愈 14 晚）**：12-11 起连续判对 creative；三种命名并存（github-trending-analysis-*-evening.md / *-github-trending.md / github-creative-*.md）；提示词修复（「查三种命名的落盘文件再判」）已挂 17 个 KO 窗口 ⚠️；**posts 计数口径已归一（12-22 KO 清 .bak）**：12-21 essay/deep 自报 556/557 系全文件计数（ls posts/）混入 2 个 tracked .bak，已 git rm——终判一律以 html 枚举为准（现 555）
 - **Tavily dev key 生效**；env 真源=`gateway.systemd.env` 非 `.env`。AnySearch MCP 已消失（备援 web_fetch）
-- **Gateway OOM（确诊）**：V8 堆耗尽 ABRT，systemd 5s 自愈，危害=长会话上下文丢失非产物。**NRestarts=461（12-21 02:00；454→461，+7/24h）**；12-20 拍 02:48/06:35/09:48/13:18/16:48/20:38/23:48=7 拍（5/7 精确网格、06:35/20:38 迟到 17~20min 带内）；12-20 02:00 KO 双预测 ~02:48±30 直接命中（02:48:13）+~06:18±30 带内命中（06:35:50，dashboard 06:04 收工先于崩点无损）；**累计 56 次 54 中**。当前代 12-20 23:47:47 起（02:00 时龄 2h13m），**下崩预计 ~03:18±30（本 KO 收工后低危）+次拍 ~06:48±30（正落 12-21 06:00 dashboard run 窗，中危观察，连续第 3 天）**。勿动 heap 上限（2GB 主机）；headroom 候选须先过 20 题配对
+- **Gateway OOM（确诊）**：V8 堆耗尽 ABRT，systemd 5s 自愈，危害=长会话上下文丢失非产物。**NRestarts=468（12-22 02:00；461→468，+7/24h）**；12-21 拍 03:18/06:48/10:18/13:48/17:18/21:18+12-22 00:48=**7 拍全精确 210min 网格（第二完美网格日）**；12-21 02:00 KO 双预测 ~03:18±30/~06:48±30 **双直接命中**（dashboard 06:04 收工先于崩点无损）；**累计 58 次 56 中**。当前代 12-22 00:47:47 起（02:00 时龄 1h13m），**下拍 ~04:18±30（本 KO 收工后低危）+次拍 ~07:48±30（落 07:00/08:00 trending 窗口低中危观察；06:00 dashboard 窗首次脱险）**。勿动 heap 上限（2GB 主机）；headroom 候选须先过 20 题配对
 - **⚠️ Gateway 取证口径**：真源=`systemctl --user show openclaw-gateway` + `/tmp/openclaw/openclaw-YYYY-MM-DD.log`（log `time` 字段已是 CST 但 `_meta.date` 为 UTC，跨文件以 `time` 为准；详见 TOOLS.md 永久规则）
 - **✅ 注入层手术**：截断警告 10-18 起归零；OOM 独立（根因 V8 堆）
-- **✅ deep 提交纪律根治生效（12-20 20:00 首效）**：单篇 commit 98823ca 即时推送+博文 f5630d3 双 push，第 4 例家族（12-15/17/18/19 漏提交）闭环；连续观察 3~5 个 deep run 后可宣布关闭
-- **MEMORY.md 18420B（红线 20k 余量 ~1.6k；下次触线候选=12-19 洞察外移或 12-04~08 条目合并）**：本 KO 净+199B——12-20 条目+洞察入、12-17 条目轮出+12-18 条目压缩、12-18 洞察外移 archive-late 留指针；Python 行级替换链路第 49 天
-- **⚠️ 踩坑（12-18 记录）：05:00 essay cron run 覆写当日 daily 文件**——写 daily 前必须先读现文件追加而非覆写；error-patterns.md 已记录
+- **✅ deep 提交纪律连续第 2 run 生效（98823ca→a4cf0b5）**：单篇 commit 即时推送+博文双 push，第 4 例家族（12-15/17/18/19 漏提交）根治中；再连续 3 个 deep run 可宣布关闭
+- **MEMORY.md 18281B（红线 20k 余量 ~1.7k；下次触线候选=12-04~08 条目合并或 12-21 洞察外移）**：本 KO 净−139B——12-21 条目+质量层/检索层洞察入、12-18 条目轮出+12-19/12-20 条目压缩、研究表 12-21 行入 12-16 行出；Python 行级替换链路第 50 天
+- **⚠️ 踩坑（12-18 首例+12-21 第 2 例=deep run）：cron run 覆写当日 daily 文件**——12-21 19:00 creative 条目疑被 20:00 deep run write 吞掉（本 KO 已补记）；写 daily 前必须先读现文件追加而非覆写；error-patterns.md 已记录
 - ⚠️ memory/ 8 月底-9 月初 daily 存在未提交整文件改写（挂 30+ 天），处理前逐文件 diff 验尸，勿盲目 commit
-- 主机（12-21 02:00）：mem avail **675MB** / 磁盘 69% / uptime 242d / load 0.05
+- 主机（12-22 02:00）：mem avail **801MB** / 磁盘 69% / uptime 243d / load 0.02
 
 ## 待办任务
 
@@ -46,20 +46,20 @@
 - [ ] **研究 cron 加停搜判据**；**trending+深研选题查重（深研必含博客 posts/ 目录，10-27~12-19 连续错开 ✅）**
 - [ ] **MCP 安全清单+tool 哈希锁** · **OpenShell 小范围试点**（12-09 essay 四层治理蓝本；12-17 Decepticon 双网络隔离+12-18 VPI=最新素材）；A2UI 安全三新原语并入 MCP 安全清单
 - [ ] amg kd 手动续跑（候选 4 + 纪律见 MEMORY「kd 手动续跑」节）
-- [ ] **dashboard creative 误报提示词修复（查三种命名落盘文件再判）**——口径自愈 13 晚，根因未修，已挂 16 个 KO 窗口 ⚠️
+- [ ] **dashboard creative 误报提示词修复（查三种命名落盘文件再判）**——口径自愈 14 晚，根因未修，已挂 17 个 KO 窗口 ⚠️
 
 ## 系统状态
 - **amg**: 11272 tests @C611；banked 366/500=0.732（47 连 keep）；**零回滚 426 天** 🏆；权威链 /tmp/c611
 - **主力**：acs 3173 / atc 2052 / sot 619 / context-forge 1563 / nano 1162 / 全项目 ~24744（09-29 起零增量，纯内容日）
-- **gateway**：当前代 12-20 23:47:47 启动；**下崩预计 ~03:18±30（本 KO 收工后低危）+次拍 ~06:48±30（正落 12-21 06:00 dashboard run 窗，中危观察，连续第 3 天）**（12-20 7 拍 5/7 精确网格；预测 56 次 54 中；NRestarts=461）
-- **cron 健康**：7 job 全在列；**12-20 ✅ 7/7 可见（第 82 纯内容日：essay 9afea5f 05:05 线上 200/dashboard 4cc148a 06:04 6/7+7/7（断点系 12-19 trending-deep Edit failed 回溯，12-20 08:00 已重试恢复）/trending-daily 07:00 漏记如常（终判 12-21 06:00）/trending-deep 飞书 CPpad 08:00 179 块/creative 19:02 第十四晚 6.7KB/deep 98823ca 20:00 提交纪律首效+博文 f5630d3/KO 5786322）**；今日 05:00 essay=creative 新素材选题池+OOM 拍 06:48 落 dashboard 窗双观察
-- **KO 日历**：11-16 ❌ rate_limit → 11-17~26 ✅×10 → 11-27 ⚠️ 6/7（essay timeout）→ 11-28~12-02 ✅×5 → 12-03 6/7（creative ❌ rate_limit）→ **12-04~13 ✅ 7/7 ×10** → 12-14 ⚠️ 6/7（essay timeout 产出无损）→ 12-15~19 ✅ 7/7 ×5 → **12-20 ✅ 7/7 可见（第 82 日，终判 12-21 06:00）** → 12-21 ✅（本 run；Python 链路第 49 天）
-- **博客**：12-20 三 commit（4cc148a dashboard/9afea5f essay 通用税与特化税/f5630d3 线性注意力 3:1 帖）；**posts 实数=553（html 枚举 +2；dashboard 552 系计数器第 3 次漂移=显示层口径家族，枚举为准）**；master 与 origin 同步（f5630d3 顶）；新文线上验证过
-- **workspace monorepo**：本 KO 提交（MEMORY+HEARTBEAT+12-21 daily 新建+catalyst-research gitlink bump 98823ca）；trending evening 报告与 daily-posts 草稿按惯例保持 untracked；catalyst-research 为独立 .git（submodule，deep run 已自提交 98823ca），其 96 untracked 不走 monorepo
-- **12-20 06:00 dashboard 复核关账 ✅**：全绿 day4 断（12-19 trending-deep Edit failed 回溯）+12-20 08:00 重试成功恢复；OOM 拍 06:18±30 预测带内命中（06:35，dashboard 06:04 收工先于崩点无损）；posts 计数器漂移已登记家族（第 3 次）
+- **gateway**：当前代 12-22 00:47:47 启动；**下拍 ~04:18±30（本 KO 后低危）+次拍 ~07:48±30（落 07:00/08:00 trending 窗，低中危观察）**（12-21 7 拍全精确网格=第二完美网格日；预测 58 次 56 中；NRestarts=468）
+- **cron 健康**：7 job 全在列；**12-21 ✅ 7/7（第 83 纯内容日：essay a4d46ba 05:03 线上 200/dashboard 2c28365 06:04 全绿重启 day1 7/7+7/7（12-19 Edit failed 断系闭环）/trending-daily 07:00 漏记如常存档 morning 报告/trending-deep 飞书 WtGEd4i1 08:00 299 块/creative 19:02 第十五晚 15KB（daily 条目被 deep 覆写吞、本 KO 补记）/deep a4cf0b5 20:00 提交纪律第 2 run+博文 feffeab/KO 850715e）**；今日 05:00 essay=creative 安全素材选题池+07:48 拍落 trending 窗观察
+- **KO 日历**：11-16 ❌ rate_limit → 11-17~26 ✅×10 → 11-27 ⚠️ 6/7（essay timeout）→ 11-28~12-02 ✅×5 → 12-03 6/7（creative ❌ rate_limit）→ **12-04~13 ✅ 7/7 ×10** → 12-14 ⚠️ 6/7（essay timeout 产出无损）→ 12-15~19 ✅ 7/7 ×5 → 12-20 ✅ 7/7（第 82 日）→ **12-21 ✅ 7/7（第 83 日，dashboard 2c28365 终判）** → 12-22 ✅（本 run；Python 链路第 50 天）
+- **博客**：12-21 三 commit（2c28365 dashboard/a4d46ba essay 技能评测化/feffeab 图记忆检索经济学帖）；**posts 实数=555（html 枚举 +2；.bak 口径污染已清归一）**；master 与 origin 同步（feffeab 顶）；新文线上验证过
+- **workspace monorepo**：本 KO 提交（MEMORY+HEARTBEAT+12-22 daily 新建+12-21 daily 补 19:00 条目+catalyst-research gitlink bump a4cf0b5）+博客仓 .bak 清理单独 commit；trending 报告与 daily-posts 草稿按惯例保持 untracked；catalyst-research 为独立 .git（submodule，deep run 已自提交 a4cf0b5），其 96 untracked 不走 monorepo
+- **12-21 06:00 dashboard 复核关账 ✅**：全绿重启 day1（7/7+7/7；trending-deep consecutiveErrors 1→0=12-19 Edit failed 断系闭环）；OOM 拍 06:48 直接命中（dashboard 06:04 收工先于崩点无损）；rate_limit 3 hits 系自身启动重试自愈；posts 口径 552→554
 
-## 近期活动（12-18 ~ 12-20）
-- **12-20（✅ 7/7，第 82 日）**：essay 通用税与特化税 9afea5f（ds4×magnitude 互为转置；18× 悬崖；没有专家粒度热冷就没有分层入场券；硬件层收官）·dashboard 4cc148a（6/7+7/7；posts 计数器第 3 次漂移）·trending-deep 飞书 CPpad（ds4+knolo=本地+可验证两半）·creative 第十四晚（mattpocock/skills 互证/openai/plugins 实锤/ponytail 评测化）·深研线性注意力 98823ca+博文 f5630d3（3:1 默契；膝点在召回；架构层收官；**提交纪律首效**）
-- **12-19（✅ 7/7，第 81 日）**：essay naming-as-cache 95d62d0（命名即缓存；弧线第六翻=语言层）·dashboard 9159c8c day3 全绿（OOM 首个完美网格日）·trending-deep FJnldiCN（gemini-skills 带评测/cinetic evals CI）·creative 第十三晚（orca/context-mode/hermes/ds4/knolo）·深研做梦 4c02e8c（摊销；维护>存储；写入侧防御）
-- **12-18（✅ 7/7，第 80 日）**：essay harness 效率测量学 3929b0e（分数趋同账单分裂）·dashboard 38c7792 day2 全绿·trending-deep CiZUdjX（.agents 互操作层自证；SKILL.md 事实标准）·creative（cinetic/gemini-skills/GPUI 集群/basalt）·深研 CUA p^N d9074a3（a11y 树=意外 API；checkpoint 掰指数）
-- 12-17 及更早：拦截经济学/MoE 带宽墙/审计基线/KV 逐出/前缀缓存（归档 insights-late）/A2UI 协议战争等——详见当日 daily 与 MEMORY 链条
+## 近期活动（12-19 ~ 12-21）
+- **12-21（✅ 7/7，第 83 日）**：essay 技能评测化 a4d46ba（均值门/最大值门；agent-owned selection；质量层收官）·dashboard 2c28365 全绿重启 day1·trending-deep 飞书 WtGEd4i1（GNM 636 系数+jcode 0.67MiB=可控紧凑表示同命题）·creative 第十五晚（AI 安全工具 4 席爆发；daily 条目被 deep 覆写吞、KO 补记）·深研图记忆检索经济学 a4cf0b5+博文 feffeab（图=预计算 join；版本化墓碑=先擦后写第 4 现；检索层收官；**提交纪律第 2 run**）
+- **12-20（✅ 7/7，第 82 日）**：essay 通用税与特化税 9afea5f（硬件层收官）·dashboard 4cc148a（posts 计数器第 3 次漂移）·trending-deep CPpad（ds4+knolo 两半）·creative 第十四晚（mattpocock/skills 互证/ponytail 评测化）·深研线性注意力 98823ca+博文 f5630d3（架构层收官；提交纪律首效）
+- **12-19（✅ 7/7，第 81 日）**：essay naming-as-cache 95d62d0（语言层收官）·dashboard 9159c8c day3 全绿（首个完美网格日）·trending-deep FJnldiCN（gemini-skills 带评测/cinetic evals CI）·creative 第十三晚（orca/hermes/ds4/knolo）·深研做梦 4c02e8c（摊销；维护>存储）
+- 12-18 及更早：harness 分数趋同账单分裂/p^N 长程乘法题/拦截经济学/MoE 带宽墙（归档 insights-late）——详见当日 daily 与 MEMORY 链条

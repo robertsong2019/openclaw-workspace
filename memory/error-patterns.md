@@ -262,3 +262,9 @@
 - **根因：** 写 daily 前未读现文件；write 工具覆写不警告（TOOLS.md「write 创建文件前必 ls-files 验证」规则只防覆写已跟踪文件于 monorepo 层，未防 cron run 间覆写）
 - **修正：** 12-18 02:00 KO 从 b0fa8b3 字节级恢复（/tmp/ko_1218_edit.py，锚点断言）；后续 KO 应检查当日 daily 是否含 02:00 KO 段
 - **出现次数：** 1（家族：12-16 creative 漏记 daily / 本次覆写=写 daily 无读改写纪律第 2 形态）
+
+### [2026-12-21] deep cron run 疑覆写当日 daily 致 19:00 creative 条目丢失
+- **场景：** 12-21 20:00 deep run 写 memory/2026-12-21.md；该文件当时应含 19:02 creative 第十五晚条目（报告文件 15KB 落盘完好，12-20 同位置有条目）
+- **错误：** deep run 后 daily 只剩 02:00/05:00/08:00/20:00 段，19:00 段消失（mtime 20:08=deep run 时间）
+- **根因：** 同 12-18 首例——写 daily 前未读现文件，write 覆写不警告
+- **修正：** 12-22 02:00 KO 补记 19:00 条目（从 evening 报告提取）；**出现次数：2（家族第 2 例，升级=KO 复核必须检查当日 daily 是否缺 19:00/其他 cron 段）**
