@@ -268,3 +268,19 @@
 - **错误：** deep run 后 daily 只剩 02:00/05:00/08:00/20:00 段，19:00 段消失（mtime 20:08=deep run 时间）
 - **根因：** 同 12-18 首例——写 daily 前未读现文件，write 覆写不警告
 - **修正：** 12-22 02:00 KO 补记 19:00 条目（从 evening 报告提取）；**出现次数：2（家族第 2 例，升级=KO 复核必须检查当日 daily 是否缺 19:00/其他 cron 段）**
+
+### [2026-12-26] feishu write 吞 markdown 字面星号（特殊字符家族第 4 形态）
+- **场景：** trending 深度分析 cron 写飞书文档，正文含「cli.*」「mcp_server.*」文件名通配写法
+- **错误：** 两个星号被 markdown 解析器配对成斜体 run，字面星号消失，read 验证发现「cli.（每操作…）与 mcp_server.（…）」错位斜体
+- **根因：** feishu write 按 markdown 解析成对 \* 为强调定界符（同「\$ 数字」家族的 LaTeX 定界问题，定界符家族换形态）
+- **修正：** get_block 定位后 update_block 改写为「cli 脚本」「mcp server 脚本」文字表述
+- **预防：** 正文文件名通配一律不用 \*，写中文全称；read 验证时留意斜体 run 错位（italic:true 出现在非预期片段=定界符被吞的信号）
+- **出现次数：** 1
+
+### [2026-12-28] deep cron run 覆写当日 daily 致 KO 段全灭（家族第 3 例，升级至 TOOLS.md）
+- **场景：** 12-28 20:05 deep run 写 memory/2026-12-28.md；该文件含 02:00 KO 已提交段（8a0e627，11 行）
+- **错误：** deep run 用 write 全文件重建，只含「晚间深研」一段，KO 段整段摧毁且无告警；其余 5 个 cron 段（05/06/07/08/19:00）当日漏记
+- **根因：** 同 12-18/12-21——写 daily 前未读现文件；「先读后追加」规则只存在于 HEARTBEAT/本文，未进 TOOLS.md 永久层，deep run 的 system prompt 不加载 HEARTBEAT 纪律
+- **修正：** 12-29 02:00 KO 从 HEAD（8a0e627）git show 字节级恢复+Python 合并（diff 纯追加验尸 +46/-0）；回填 5 段漏记
+- **升级（第 3 次规则）：** 已写入 TOOLS.md 永久规则「cron 任务写 daily 一律先 read 后 append，禁 write 覆写」；07:00 prompt 另加落盘硬要求
+- **出现次数：** 3（家族：12-18 essay 覆写 / 12-21 deep 覆写 / 12-28 deep 覆写；12-22~27 六天无复发后复发=文档层约束对 cron run 无效，靠 TOOLS.md 加载才可达）
