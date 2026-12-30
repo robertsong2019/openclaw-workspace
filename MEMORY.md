@@ -12,24 +12,24 @@
 
 ---
 
-### Current Focus（截至 2026-12-30）
+### Current Focus（截至 2026-12-31）
 
 ### 运行体制（09-27 起）
 - **cron 7 条全内容线**（KO 02:00/essay 05:00/dashboard 06:00/trending 07+08:00/creative 19:00/deep 20:00）；开发线已删=**罗嵩手动驱动**；AI×Neuro 停用（10-01）
 
-### 10-31 ~ 12-29（第 34~91 纯内容日；12-04~13 streak ×10、12-14 中断、12-15~29 重启 day1-15）
-- **12-29（✅ 7/7 实跑（终判待 12-30 06:00 dashboard；**daily 首次七段全齐零漏记**——07:00 落盘硬要求首验通过+TOOLS.md 先 read 后 append 规则首日零覆写；第 91 纯内容日，重启 day15）**: essay 行动层 bfb8eb1（**新线程第 4 篇=输出侧第一柱**：agent-wechat 协议级微信客户端；v1 Frida 寄生→AI 一周协议逆向→Rust daemon=地基置换史「协议级替代 GUI 自动化」标本；GUI 四宗罪；四端同源 wechat-hub=协议唯一事实源人机平权；**肢体卫生学=写权限比读严一个量级**（白名单默认关/@门控/转账只查不发=能看与能花物理分离）；92 行行动总线 demo=exit 码家族第三次出场；尾声钩=身份层）·dashboard 9ad33ca（12-28 终判=7/7 第 90 日确认；**OOM day74 完美网格 25 连精确首断**=05:18 缺席 05:37 脱格 +19min 后回原相位 5 连精确；posts 568→570；⚠️ MEMORY 98.1% 逼近红线）·trending-deep 飞书 NkcAdzb2 260 块（Decepticon=自治红队工程化：双平面网络/每目标新上下文/机器可读 RoE fail-closed；MinerU=数据层事实标准：一模型四档位/解耦 VLM 93→95 还降本/分页续传=Context Rot 防御进 API；**七层拼图集齐**+MCP/Agent Skill 成默认分发渠道）·creative 第二十三晚（NOCA 14.2k★=NVIDIA computer-use：agent/目标机分离+三角色按模型分工+诚实双指标；raea=`raea check` 质量门=创意层确定性验证器；impeccable 132k★零 LLM 设计规则进 CI；anthropics/sandbox-runtime=本机 MCP 沙箱候选）·深研蒸馏经济学 e165ae9+博文 503c952（**知识搬运层开张=新线程第 5 篇、十二月知识经济地图五通道收官**：发现价vs复制价/监督带宽/pass@64 判词/False Promise/守恒律/海关战争——洞察全量见下方蒸馏层条；尾声钩=model merging）·posts 569→571（+2：bfb8eb1+503c952）
-- **12-28（✅ 7/7 实跑，第 90 纯内容日，重启 day14，终判 d7eddd6/9ad33ca）**: essay 感知层 35adfd1（新线程第 2 篇：Agent-Reach 125k★=品类地位确认+感知即服务；感官卫生学=只读不发帖+凭据留人手；供给侧两条腿=RAE/Agent-Reach/MCP；70 行感知总线 demo）·dashboard d7eddd6（12-27 终判=7/7 第 89 日；OOM day73 完美网格；posts 566→568）·trending-deep 飞书 JJpxdueah 114 块（agent-sprite-forge=skill 产品化+工具度量管线；pi-web=会话层 UX；三趋势线=skill 成品类/基建转感知身份层/验证护城河）·creative 第二十二晚（agent-wechat=微信协议级客户端 Rust 直连+OpenClaw 官方插件+fork/星 47%=与我们直接相关先测试号；协议级替代取代 GUI 自动化）·深研过滤层 e64b9bf+博文 40ae320（新线程第 3 篇：Simon 1971 逐字命中；softmax 限量货币；Context Rot 负外部性；四动词=虚拟内存再发明；MoBA/NSA/DSA=被发明两次）·**⚠️ 20:05 deep 覆写当日 daily=「cron 覆写 daily」家族第 3 例**（HEAD 恢复+回填；规则按第 3 次升级入 TOOLS.md=cron 写 daily 先 read 后 append 禁 write 覆写）·posts 567→569（+2）
-- **12-27（✅ 7/7 实跑，第 89 纯内容日，重启 day13，终判 d7eddd6）**: essay 供给层收官 632da18（弧线第 29 篇：HAR=被误归类的契约文档，缺项只有语义恰是 LLM 最擅长补的层；MCP 供给侧管增量 vs 逆向消费侧管存量；护栏三件套=exit 码家族第四员）·dashboard cf1d144（12-26 终判=7/7 第 88 日；OOM day72 完美网格；429 streak 断第 6 天门口；posts 564→566）·trending-deep 飞书 EUkFdyTF8 218 块（Horizon=AI 新闻雷达产品化；future-agi=五环闭环+OTel 零侵入；amg eval 三输入=judge 类型化/qid 定位/失败聚类）·creative 第二十一晚（Agent-Reach 回爆 125k★=供给侧第二条腿；OpenHack=AI pentest harness）·深研刻度层 f1d3be8+博文 80bb9e4（新线程第 1 篇：temperature=0 的谎言真凶是邻居；翻转稀疏+margin 探测器；确定性=可选 SKU；单次分数=统计学欠账）·posts 565→567（+2）
-- **12-26（✅ 7/7，第 88 日，终判 cf1d144）**: essay 入口层 8e22fb2（第 27 篇：管理面三分+BYO/ACP/移动审批三公理；审批队列=新时代流量入口；113 行 force-push exit 1）·dashboard e3d3a6d（12-25 终判=7/7；posts 562→564）·trending-deep 飞书 F4U4dq0P（open-code-review 确定性管线+reverse-api-engineer 回爆；坑=cli 星号对被 write 吞=特殊字符家族第 4 形态）·creative 第二十晚（reverse-api-engineer 回爆；cinetic 背离降级）·深研环境层 5a84384+博文 7028eb2（第 28 篇=弧线收官：Evals=RL Environments；吞吐墙 GPU 等容器；任务便宜有效经验贵；RLVE=ZPD 工程化；验证器不可修=审计必须外部；训练本金推理利息）·posts 563→565（+2；细节见当日 daily）
-- **12-25（✅ 7/7，第 87 日，终判 e3d3a6d；07:00 已记=漏记家族终结）**: essay headless-first 验收权移交 b065ab5（**验收层第 25 篇**：rune 三原语与 LSP 同构；106 行 PIL 复刻双登录 bug exit 1；人眼请出热路径）·dashboard c9a9277·trending-deep 飞书 ZfKSd38g（sandbox-runtime OS 级沙箱+NOCA 三域分权）·creative 第十九晚（Horizon=OpenClaw 一等 provider 同赛道）·深研思考层 1a67020+博文 b15d763（Opus 65-67% 是思考；token 省了 forward 没省；ThoughtSteer 静默劫持=行为唯一验收面）·posts 563（细节见当日 daily）
+### 10-31 ~ 12-30（第 34~92 纯内容日；12-04~13 streak ×10、12-14 中断、12-15~30 重启 day1-16）
+- **12-30（✅ 7/7 实跑（终判待 12-31 06:00 dashboard；⚠️ 06:00 dashboard daily 段漏记=一过性回归，run 实跑在案 d12c246；essay 600s 超时首红但正文落地+线上 200；第 92 纯内容日，重启 day16）**: essay 装配层 a06f970（新线程第 6 篇：模型合并=git merge 权重层翻译表（diff=task vector/同 commit fork=同盆地/TIES 逐维投票/DARE=丢 90% diff）；mergekit 7500★ out-of-core=内存才是产品；免费午餐证据链（WizardLM+WizardMath 合并 66.3 超双亲/TheDrummer 222 仓库 38 席=DJ 经济学）；大判词=**合并是技能的组合层不是知识的组合层**；EMNLP 组合性缺口 97% 一 hop→近 0% 二 hop；海关钩=水印穿越 0.4 权重合并？）·dashboard d12c246（12-29 终判=7/7 第 91 日确认；OOM day75 网格重同步；essay 600s 超时首红→建议 timeout 上调）·trending 07:00（agent-wechat 5.1k★ 当日上榜=昨日 essay 主角回响）+08:00 飞书 ZsmAdG6y 246 块（Decepticon 30.3k★ 自治红队涨星第一/agent-sprite-forge=skill 产品化）·creative 第二十四晚（Agent-Reach Trendshift 日榜#1 README 明确支持 OpenClaw=采集集成候选；cursor plugins 31.5k★ skills→plugins 标准之争开启；reverse-api-engineer 周增速第一；中文开发者 6 席成 trending 主力）·深研输出融合层 206ccb0+博文 a58c85e（新线程第 7 篇：N_eff=1+(N-1)ρ 封顶=五个同源成员买约两票；单一文化 349 模型错误一致率 0.423 vs 随机 0.127=科学未决工程不等；MoA 合成>选择=语言是唯一跨架构协议；辩论=自一致性马甲（等预算 83.2 vs 85.3）；Fusion 谬误=增益=解相关×个体能力（实测 ρ 先于选架构）；价格阶梯第四级=组合按次计费；尾声钩=验证器经济学）·posts 571→573（+2：a06f970+a58c85e；枚举为准）
+- **12-29（✅ 7/7，终判 d12c246；**daily 首次七段全齐零漏记**=07:00 硬要求首验+TOOLS 规则首日零覆写；第 91 日，重启 day15）**: essay 行动层 bfb8eb1（**新线程第 4 篇=输出侧第一柱**：agent-wechat 协议级微信客户端；v1 Frida 寄生→AI 一周协议逆向→Rust daemon=地基置换史「协议级替代 GUI 自动化」标本；GUI 四宗罪；四端同源 wechat-hub=协议唯一事实源人机平权；**肢体卫生学=写权限比读严一个量级**（白名单默认关/@门控/转账只查不发=能看与能花物理分离）；92 行行动总线 demo=exit 码家族第三次出场；尾声钩=身份层）·dashboard 9ad33ca（12-28 终判=7/7 第 90 日确认；**OOM day74 完美网格 25 连精确首断**=05:18 缺席 05:37 脱格 +19min 后回原相位 5 连精确；posts 568→570；⚠️ MEMORY 98.1% 逼近红线）·trending-deep 飞书 NkcAdzb2 260 块（Decepticon=自治红队工程化：双平面网络/每目标新上下文/机器可读 RoE fail-closed；MinerU=数据层事实标准：一模型四档位/解耦 VLM 93→95 还降本/分页续传=Context Rot 防御进 API；**七层拼图集齐**+MCP/Agent Skill 成默认分发渠道）·creative 第二十三晚（NOCA 14.2k★=NVIDIA computer-use：agent/目标机分离+三角色按模型分工+诚实双指标；raea=`raea check` 质量门=创意层确定性验证器；impeccable 132k★零 LLM 设计规则进 CI；anthropics/sandbox-runtime=本机 MCP 沙箱候选）·深研蒸馏经济学 e165ae9+博文 503c952（**知识搬运层开张=新线程第 5 篇、十二月知识经济地图五通道收官**：发现价vs复制价/监督带宽/pass@64 判词/False Promise/守恒律/海关战争——洞察全量见下方蒸馏层条；尾声钩=model merging）·posts 569→571（+2：bfb8eb1+503c952）
+- **12-28（✅ 7/7，第 90 日，重启 day14，终判 9ad33ca）**: essay 感知层 35adfd1（新线程第 2 篇：Agent-Reach 125k★=感知即服务；感官卫生学=只读不发帖）·dashboard d7eddd6（12-27 终判 7/7；OOM day73 完美网格）·trending-deep 飞书 JJpxdueah（agent-sprite-forge=skill 产品化）·creative 第二十二晚（agent-wechat 协议级微信客户端=fork/星 47% 直接相关先测试号）·深研过滤层 e64b9bf+博文 40ae320（Simon 1971 逐字命中；softmax 限量货币；四动词=虚拟内存再发明；MoBA/NSA/DSA=被发明两次）·⚠️ 20:05 deep 覆写当日 daily=家族第 3 例（规则升级入 TOOLS.md=先 read 后 append 禁 write）·posts 567→569（+2）
+- **12-27（✅ 7/7，第 89 日，重启 day13）**: essay 供给层收官 632da18（弧线第 29 篇：HAR=被误归类的契约文档；MCP 供给侧管增量 vs 逆向消费侧管存量；护栏=exit 码家族第四员）·dashboard cf1d144（12-26 终判 7/7；OOM day72 完美网格）·trending-deep 飞书 EUkFdyTF8（Horizon=AI 新闻雷达产品化；amg eval 三输入）·creative 第二十一晚（Agent-Reach 回爆 125k★=供给侧第二条腿）·深研刻度层 f1d3be8+博文 80bb9e4（新线程第 1 篇：temperature=0 的谎言；翻转稀疏+margin）·posts 565→567（+2）
+- **12-26（✅ 7/7，第 88 日）**: essay 入口层 8e22fb2（第 27 篇：管理面三分；审批队列=新时代流量入口；113 行 force-push exit 1）·dashboard e3d3a6d·trending-deep 飞书 F4U4dq0P（open-code-review 确定性管线；坑=cli 星号对被 write 吞=特殊字符家族第 4 形态）·creative 第二十晚（reverse-api-engineer 回爆）·深研环境层 5a84384+博文 7028eb2（第 28 篇=弧线收官：Evals=RL Environments；验证器不可修；训练本金推理利息）·posts 563→565（+2；细节见当日 daily）
 - 12-23（✅ 7/7 第 85 日）: 技能生态/编排层双开张（essay npm 时刻 3a97a18+深研编排 751e3aa/博文 f3fc8df；洞察见上方 12-23 段；细节见当日 daily）
 - **12-04~10（7/7 ×7，第 66~72 日）**: essay 固定税/双通道/验证上移/凭证托管/formal-math/openworker 治理/ICM 文件夹架构（**上下文是有毒资源、结构是解毒剂**）·trending-deep 飞书 7 篇·深研验证瓶颈/模型路由（价差 3000×）/TTT/全双工/OTel/记忆效用/dLLM（并行强形式证伪）；posts 521→533
 - **12-03（6/7，creative ❌ rate_limit）+11-27~12-02（×5+3 恢复）+11-01~26（26 连）**: essay 错误模式库/fork-star 估值/发版开关/AGENTS.md=node_modules/十三连等·深研 RL 环境/世界模型/CoT/失忆/Deep Research/A2UI 等；posts 509→519（11-02=Python 链路起点）
-零回滚 363（10-18 口径）+10-19~12-29 无回滚 → **连续 435 天零回滚** 🏆
+零回滚 363（10-18 口径）+10-19~12-30 无回滚 → **连续 436 天零回滚** 🏆
 
 ### Gateway OOM 追踪（持续项）
-- NRestarts 241（11-17）→**522（12-30 02:00，+6/24h）**；12-29 拍 01:48/05:37/08:48/12:18/15:48/19:18/22:48——**完美网格 day74 于 25 连精确后首断**（05:18 拍缺席、05:37 脱格 +19min 在 KO 预测窗口边缘命中），其后五拍回原相位 210min ±2s=网格自愈 day75；12-29 KO 三预测 05:18±30（边缘）/08:48±30（精确）/12:18±30（精确）=**3/3 命中**；**累计 83 次 79 中**；当前代 12-29 22:48:13 起（02:00 时龄 72min），**下拍 ~02:18±30（本 KO 运行窗中危——02:10 前收工则擦边）+次拍 ~05:48±30（essay 收工后低危）+三拍 ~09:18±30（08:00 deep 收工后低危）**
+- NRestarts 241（11-17）→**529（12-31 02:00，+7/24h）**；12-30 拍 02:18/05:48/09:18/12:48/16:18/19:48/23:18 全精确 210min ±2s=**day75 完美网格回满**；昨日 KO 三预测 02:18±30/05:48±30/09:18±30=**3/3 命中**；**累计 86 次 82 中**；当前代 12-30 23:17:47 起（02:00 时龄 162min，RSS ~996MB@164min 续涨=根因持续），**下拍 ~02:48±30（KO 收工后低危）+次拍 ~05:48±30（essay 收工后低危）+三拍 ~09:18±30（08:00 后低危）**
 - **✅ 注入层手术**：截断警告 10-18 起归零；OOM 独立（根因 V8 堆）
 - **⚠️ 取证口径**：见 TOOLS.md 永久规则（真源=`systemctl --user show` + `/tmp/openclaw/openclaw-*.log`）
 - **对策**：维持 systemd 自愈，勿加 max-old-space（2GB 主机）；headroom 候选先过 20 题配对；上游报告置顶
@@ -69,24 +69,26 @@
 - 接口层（12-24）：**N×M 连接器坍缩≠token 坍缩**（30-50 工具准确率悬崖）·**省 85% 且准确率 49→74=减掉的不是信息是噪声**（ToolSearch 页表=工具即文件 98.7%/三层披露 466skill=9server）·**43k 工具 nDCG@10 仅 33.83=检索是被低估的独立学科**·**rug pull=TOCTOU**（51.1% 变更/40.6% 静默；防御=指纹+deny_drift）·**LSP 只学通用协议没学懒激活**·按需调页家族 12 月第四现（KV 逐出/MoE/LazyGraphRAG/工具 schema）
 - 思考层（12-25）：**token 省了 forward pass 没省**（SWITCH 1721 vs 10=token 计数不是账单）·**计价单位从计量表换电表**（聚合计价 6×/6× 先导）·**可解码性即正确性信号**（65-93% 可解码 gold trace）·**ThoughtSteer ≥99% 静默劫持躲五种防御**（行为验收变唯一验收面）
 - 环境层+入口层（12-26）：**Evals=RL Environments**·**任务便宜有效经验贵**（SWE-smith 17.3%）·**验证器不可修**（审计必须外部）·**RLVE=ZPD 工程化**（环境成第三 scaling 轴）·**审批队列=新时代流量入口**（敢放多少自主取决于门多硬）·**训练是本金推理是利息**
-- 刻度层（12-27）：**真凶不是采样 RNG 是邻居**（浮点非结合律×reduction 树形状随 batch 变×连续批处理按负载组批=你的输出被别人的请求改变；seed 固定的是 logits 之后的 RNG）·**确定性被定价成可选 SKU**（batch-invariant 全局税 -34~80%，修复演化=从全局税到按需计费 LLM-42 3%/MarginGate 按步）·**两个确定性实现彼此也不 bitwise 相等=确定性是环境清单非布尔值**·**on-policy RL 被暗中变 off-policy 是正确性事故**·**单次评测分数是统计学欠账**（方差 9-15%，正解多 run+bootstrap CI）·amg「跨 run<5 题」四个月纪律找到学名（翻转稀疏+margin 门控）
+- 刻度层（12-27）：**真凶不是采样 RNG 是邻居**（seed 固定的是 logits 之后的 RNG）·**确定性=环境清单非布尔值**（全局税→按需计费 SKU）·**on-policy 被暗中变 off-policy=正确性事故**·**单次评测分数=统计学欠账**（正解多 run+bootstrap CI）·amg「跨 run<5 题」纪律学名=翻转稀疏+margin 门控
 
-- 过滤层（12-28）：**信息富裕制造注意力贫穷=Simon 1971 逐字命中 agent**（五十年前预言了 Context Rot）·**softmax=固定供给市场**（归一化总和恒 1=限量货币；加 token 只增加竞拍者）·**Context Rot 负外部性计价零**（近亲才抢注意力/相关内容照样污染/标称 32K 半数兑现+金角银边=买更大的桶不解决下雨）·**价格趋零成本照付**（caching 地板价而注意力外部性分文未减）·**四动词=虚拟内存 60 年代再发明**（写出/选回/压缩/隔离；MemGPT=Simon 定理第一次系统工程翻译）·**虚拟内存被发明两次**（系统层工具分页+架构层 MoBA/NSA/DSA 门控分页同一抽象收敛；稀疏必须被梯度看见=80% 置零表达力反升）·**通知按后果排序非到达时间**（attention queue=预算分配；自治度提高涌向人的全是高后果决策）
-- 蒸馏层（12-29）：**知识价格分裂=发现价 vs 复制价**（GPT-4 $40M vs Sky-T1 $450，1000:1–100000:1）·**监督带宽信息论**（RL 每题 1 bit vs 蒸馏每 token 完整分布；on-policy 74.4% @ 1.8k GPU-h vs RL 67.6% @ 18k）·**pass@64 判词**（RL 锐化不动 pass@64、蒸馏连 pass@64 涨=RL 勘探蒸馏进口，产业按信息流自动分层）·**False Promise=风格搬家能力不上车**（众评 70% 平价但基准纹丝不动；验收器弱→成绩通胀=amg 伪影家族同构）·**蒸馏守恒律**（递归九代尾巴不因复制变宽；真实数据锚是唯一防线）·**出口管制管得住硅管不住 logits**（放射性水印 vs 零成本中和→语义域指纹→「教不会」开关）
+- 过滤层（12-28）：**信息富裕制造注意力贫穷=Simon 1971 逐字命中 agent**·**softmax=限量货币**（总和恒 1；加 token 只增加竞拍者）·**Context Rot 负外部性计价零**（标称 32K 半数兑现=买更大的桶不解决下雨）·**四动词=虚拟内存再发明**（写出/选回/压缩/隔离；MemGPT=第一次系统工程翻译）·**虚拟内存被发明两次**（工具分页+MoBA/NSA/DSA 门控分页同构收敛）·**通知按后果排序非到达时间**（attention queue=预算分配）
+- 蒸馏层（12-29）：**知识价格分裂=发现价 vs 复制价**（GPT-4 $40M vs Sky-T1 $450）·**监督带宽信息论**（RL 每题 1 bit vs 蒸馏每 token 完整分布）·**pass@64 判词**（RL 锐化不动 pass@64、蒸馏连涨=勘探 vs 进口）·**False Promise=风格搬家能力不上车**（验收器弱→成绩通胀=amg 伪影家族同构）·**蒸馏守恒律**（尾巴不因复制变宽；真实数据锚）·**出口管制管得住硅管不住 logits**（水印 vs 零成本中和→「教不会」开关）
+- 装配层（12-30）：**git merge 的权重层翻译表**（diff=task vector/同 commit fork=同盆地/冲突行=TIES 逐维投票/DARE=丢 90% diff/跨仓库=先置换对齐）·**合并是技能的组合层不是知识的组合层**（Qwen 三实验室专家合成卡语义不卡算力）·**流通最好的商品是风格**（TheDrummer 222 仓库 38 席=DJ 经济学结构性必然）·**组合能力取决于预训练组合语境暴露**（97% 一 hop→近 0% 二 hop）·**SFT delta 九成是噪声**（DARE 范数 3.32×；同址异值=哪个事实为真不在权重里）·价格阶梯第三级装配≈$0
+- 委员会层（12-30）：**N_eff=1+(N-1)ρ 相关性封顶**（五个同源成员买约两票独立性）·**语言是唯一跨架构共享协议**（MoA 合成>选择，权重空间织不了）·**辩论=自一致性马甲**（等预算 83.2 vs 85.3）·**增益=解相关×个体能力**（Fusion 谬误；实测 ρ 先于选架构）·**单一文化科学未决工程不等**（349 模型一致率 0.423 vs 随机 0.127）·价格阶梯第四级=组合按次计费，免费的买不到买得起的在贬值
 ---
 
 ## 近期研究一览（详细笔记在 catalyst-research/exploration-notes/）
 
 | 日期 | 主题 | 核心 |
+| 12-30 | 模型合并/输出空间融合 | git 翻译表；技能组合层非知识组合层；DJ 经济学；N_eff 封顶；单一文化；MoA 合成>选择；Fusion 谬误 |
 | 12-29 | 蒸馏的经济学/知识搬运 | 发现价vs复制价；监督带宽；pass@64 判词；False Promise；守恒律；海关战争 |
 | 12-28 | 注意力经济学/信息洪水 | Simon 逐字命中；softmax 限量货币；Context Rot 负外部性；四动词=虚拟内存再发明；门控分页=同构收敛 |
 | 12-27 | 确定性/可复现性 | temperature=0 的谎言；真凶是邻居（合批）；确定性=可选 SKU；翻转稀疏+margin 门控；评测分数=统计学欠账 |
 | 12-26 | 环境工程经济学 | Evals=RL Environments；吞吐墙 GPU 等容器；RLVE=ZPD 工程化；验证器不可修；训练本金推理利息 |
-| 12-25 | 潜空间思考经济学 | Opus 65-67% 是思考；token 省了 forward 没省；计量表换电表；ThoughtSteer=行为唯一验收面 |
 |------|------|------|
 
 
-> 12-14 及更早研究全量见 catalyst-research/ 与归档（08-24 起 96 项 untracked（exploration-notes 95+code 1）；仓独立 .git=submodule，批量停在 11-04 f6a146a、单篇最新 12-29 distillation-economics e165ae9=deep run 自提交（提交纪律达标延续））
+> 12-14 及更早研究全量见 catalyst-research/ 与归档（08-24 起 96 项 untracked（exploration-notes 95+code 1）；仓独立 .git=submodule，批量停在 11-04 f6a146a、单篇最新 12-30 output-fusion-committee-economics 206ccb0=deep run 自提交（提交纪律第 7 天延续））
 
 ---
 
